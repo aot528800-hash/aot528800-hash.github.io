@@ -41,3 +41,9 @@ preview-*.png
 # 视觉回归的抓取数据（截图/文本/manifest）：本地验证产物，随对比重新生成，不进版本库
 /tests/visual/baseline/
 /tests/visual/after/
+# 分批对比产物（after-bN/base-bN 等）：同属本地验证数据，不进版本库
+/tests/visual/after-*/
+/tests/visual/base-*/
+
+# 依赖锁文件：本仓库统一用 package-lock.json，pnpm 锁文件为本地生成，不进版本库
+/pnpm-lock.yaml

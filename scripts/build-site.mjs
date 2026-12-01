@@ -423,8 +423,11 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 @media (max-width: 1100px) { .nav-cta { display: none; } .nav-links { gap: 16px; } }
 
-/* 手机端导航（2026-11-18）：之前 ≤560px 直接把导航整块 display:none，
-   手机上除了 Logo 没有任何入口。现在收成「菜单」按钮 + 下拉面板。 */
+/* 窄屏导航（2026-11-18 建，2026-12-01 调整断点）：之前 ≤560px 直接把导航整块
+   display:none，手机上除了 Logo 没有任何入口，故改为「菜单」按钮 + 下拉面板。
+   2026-12-01：8 个导航项在 560–1100px 区间靠 gap:16px 硬挤，13.5px 字号实测
+   到 819px 宽已明显拥挤。断点提到 900px，让平板/窄窗口也走下拉菜单；
+   900–1100px 仍有 6 项可舒适横排。 */
 .nav-burger {
   display: none;
   margin-left: auto;
@@ -441,7 +444,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .nav.nav-open .nav-burger span:nth-child(2) { opacity: 0; }
 .nav.nav-open .nav-burger span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
 
-@media (max-width: 560px) {
+@media (max-width: 900px) {
   .nav-burger { display: flex; }
   .nav-links {
     display: none;

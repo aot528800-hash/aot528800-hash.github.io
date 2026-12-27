@@ -40,6 +40,11 @@ describe('搜索', () => {
     expect(titles('  国奖  ')).toEqual(titles('国奖'))
   })
 
+  it('突然困难的自然表达可查临时困难补助', () => {
+    expect(titles('家里突然困难')[0]).toBe('临时困难补助')
+    expect(titles('突发困难')).toContain('临时困难补助')
+  })
+
   it('无匹配时返回空数组', () => {
     expect(titles('量子引力')).toEqual([])
   })

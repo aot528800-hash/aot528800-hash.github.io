@@ -5,34 +5,71 @@
   })
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* 搜索：按卡片文本过滤 */
+  /* 搜索：与 App 共用纯函数及别名，数据只来自公开政策。 */
   var q = document.getElementById('q');
   if (q) {
     var clear = document.getElementById('qclear');
     var cards = [].slice.call(document.querySelectorAll('#results .card'));
     var groups = [].slice.call(document.querySelectorAll('#results .group-block'));
     var none = document.getElementById('noresult');
-    var hay = cards.map(function (c) { return (c.textContent || '').toLowerCase(); });
+    var records = cards.map(function (c) { return JSON.parse(c.dataset.search); });
+    var status = document.getElementById('search-status');
+    var SEARCH_ALIASES = {"突然困难":"临时困难补助","突发困难":"临时困难补助","家里困难":"家庭经济困难学生认定","家庭困难":"家庭经济困难学生认定","国奖":"国家奖学金","国励":"国家励志奖学金","励志":"国家励志奖学金","助学金":"国家助学金","贷款":"生源地信用助学贷款","国开行":"生源地信用助学贷款","当兵":"服兵役","入伍":"服兵役","退役":"退役","勤工":"勤工助学","减免":"学费减免","绿色通道":"绿色通道","认定":"家庭经济困难学生认定"};
+    var searchPolicies = function searchPolicies(policies, rawQuery) {
+  const q = String(rawQuery || '').trim()
+  if (!q) return []
+
+  const lower = q.toLowerCase()
+  const expanded = Object.keys(SEARCH_ALIASES)
+    .filter((k) => q.includes(k))
+    .map((k) => SEARCH_ALIASES[k].toLowerCase())
+
+  const hits = []
+  const hit = (text) => text.includes(lower) || expanded.some((t) => text.includes(t))
+
+  for (const p of policies) {
+    const title = String(p.title || '').toLowerCase()
+    const meta = [p.subtitle, p.tag, p.source].filter(Boolean).join(' ').toLowerCase()
+    const body = String(p.description || '').toLowerCase()
+
+    // 标题命中排最前；其次副标题/标签/依据；最后才是简介里顺带提到
+    let score = 0
+    if (hit(title)) score = 3
+    else if (hit(meta)) score = 2
+    else if (hit(body)) score = 1
+
+    if (score) hits.push({ p, score })
+  }
+
+  hits.sort((a, b) => b.score - a.score)
+  return hits.map((h) => h.p)
+};
 
     function run() {
-      var v = (q.value || '').trim().toLowerCase();
+      var v = (q.value || '').trim();
+      var matches = new Set(v ? searchPolicies(records, v).map(function (p) { return p.id; }) : records.map(function (p) { return p.id; }));
       clear.hidden = !v;
       var shown = 0;
       cards.forEach(function (c, i) {
-        var hit = !v || hay[i].indexOf(v) !== -1;
+        var hit = matches.has(records[i].id);
         c.style.display = hit ? '' : 'none';
         if (hit) shown++;
       });
       groups.forEach(function (g) {
-        var any = [].slice.call(g.querySelectorAll('.card')).some(function (c) {
-          return c.style.display !== 'none';
-        });
-        g.style.display = any ? '' : 'none';
+        var all = [].slice.call(g.querySelectorAll('.card'));
+        var count = all.filter(function (c) { return c.style.display !== 'none'; }).length;
+        g.style.display = count ? '' : 'none';
+        g.querySelector('.group-count').textContent = v ? count + ' / ' + all.length + ' 项' : all.length + ' 项';
       });
       none.hidden = shown > 0;
+      status.textContent = v ? '找到 ' + shown + ' / ' + cards.length + ' 个资助项目' : '全部 ' + cards.length + ' 个资助项目';
+      document.getElementById('search-jump').hidden = !v;
     }
 
     q.addEventListener('input', run);
+    q.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') { document.getElementById('policies').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); }
+    });
     clear.addEventListener('click', function () { q.value = ''; run(); q.focus(); });
     run();
   }

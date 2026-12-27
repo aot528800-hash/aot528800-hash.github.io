@@ -7,7 +7,9 @@
  * 运行：node tests/e2e/run.mjs
  */
 import { spawn } from 'node:child_process'
-import { existsSync, readdirSync, statSync } from 'node:fs'
+import { existsSync, readdirSync, statSync, mkdtempSync, rmSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
 import { setTimeout as sleep } from 'node:timers/promises'
 import { preview } from 'vite'
 
@@ -15,6 +17,7 @@ const CHROME = process.env.CHROME_PATH || 'C:\\Program Files\\Google\\Chrome\\Ap
 const PORT = 4183
 const BASE = `http://127.0.0.1:${PORT}/#/`
 const DEBUG_PORT = 9361
+const CHROME_PROFILE = mkdtempSync(join(tmpdir(), 'aid-e2e-'))
 
 const results = []
 let failed = 0
@@ -46,7 +49,8 @@ async function launch() {
   const chrome = spawn(CHROME, [
     '--headless=new',
     `--remote-debugging-port=${DEBUG_PORT}`,
-    '--user-data-dir=D:\\deepseekhermsh\\apk_analysis\\chrome-e2e',
+    '--user-data-dir=' + CHROME_PROFILE,
+    '--disable-dev-shm-usage',
     '--no-first-run',
     '--no-default-browser-check',
     '--disable-gpu',
@@ -593,6 +597,7 @@ try {
 } finally {
   try { ws.close() } catch {}
   try { chrome.kill() } catch {}
+  try { rmSync(CHROME_PROFILE, { recursive: true, force: true }) } catch {}
   try { server.httpServer.close() } catch {}
 
   const pass = results.filter((r) => r.ok).length

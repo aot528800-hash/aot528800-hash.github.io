@@ -243,7 +243,7 @@ onBeforeUnmount(() => {
             <span class="cell-subtitle">意见反馈与内容纠错（微信联系）</span>
           </span>
           <span class="cell-detail">微信</span>
-        </a>
+        </div>
         <div class="cell">
           <span class="tile" style="background: var(--blue-tint)">💬</span>
           <span class="cell-body">

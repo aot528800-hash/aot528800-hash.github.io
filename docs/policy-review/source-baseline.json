@@ -1,0 +1,280 @@
+{
+  "checkedAt": "2026-12-27T14:09:28.027320+00:00",
+  "noPolicyChanges": true,
+  "sources": [
+    {
+      "id": "cqRecognition",
+      "url": "https://jw.cq.gov.cn/zwgk/zfxxgkml/zcwj/qtwj/201912/t20191226_3088402_wap.html",
+      "document": "渝教财发〔2019〕10号",
+      "policyIds": [
+        "difficulty-assessment"
+      ],
+      "scope": "第24、25条：申请、学校认定及全流程期限；结果公示最低时长。不代替本校院级细则。",
+      "status": "fetched",
+      "httpStatus": 200,
+      "finalUrl": "https://jw.cq.gov.cn/zwgk/zfxxgkml/zcwj/qtwj/201912/t20191226_3088402_wap.html",
+      "contentType": "text/html",
+      "sha256": "61c6649449b96c3ca006e8af36ade9052a76ece942ce7801757fdc486a67ea6b",
+      "textSha256": "be17d53ff9b97183275a6298c828739b45a8f7cd5a477e2b22e68634cc1ec0aa",
+      "textLength": 7178,
+      "difference": "new_snapshot_review_required"
+    },
+    {
+      "id": "nationalAwards",
+      "url": "https://jkw.mof.gov.cn/zhengcefabu/202410/t20241029_3946420.htm",
+      "document": "财教〔2024〕181号",
+      "policyIds": [
+        "national-scholarship",
+        "encouragement-scholarship",
+        "national-grant",
+        "military-grant"
+      ],
+      "scope": "高校本专科国家奖助学金调整文件；校内申请、排序、公示及发放细节待核。",
+      "status": "fetched",
+      "httpStatus": 200,
+      "finalUrl": "https://jkw.mof.gov.cn/zhengcefabu/202410/t20241029_3946420.htm",
+      "contentType": "text/html",
+      "sha256": "4f5f9e4fec78226062943b732952c4a1d4d63168c549cf4c188b7703787175a4",
+      "textSha256": "c2e852d6125a9a2015fd8b707a2e66f17e287b29a646ac36fc5034add2d89981",
+      "textLength": 2316,
+      "difference": "new_snapshot_review_required"
+    },
+    {
+      "id": "cqAwards",
+      "url": "https://czj.cq.gov.cn/zwgk_268/zfxxgkml/zcwj/qtwj/202412/t20241205_13865738.html",
+      "document": "渝财教〔2024〕172号",
+      "policyIds": [
+        "national-scholarship",
+        "encouragement-scholarship",
+        "national-grant",
+        "military-grant"
+      ],
+      "scope": "高校本专科助学金三档及奖助学金调整。校内执行细节待核。",
+      "status": "fetched",
+      "httpStatus": 200,
+      "finalUrl": "https://czj.cq.gov.cn/zwgk_268/zfxxgkml/zcwj/qtwj/202412/t20241205_13865738.html",
+      "contentType": "text/html",
+      "sha256": "4dbd21a824cba0070a5ccb5e8c18dc7507df869bd5026ac7a1b0cbf09609727d",
+      "textSha256": "418077f8f81ef98a8d3a06597bd98c1545eb6d63244b8eaf0cfcc6f0d19ae60b",
+      "textLength": 2222,
+      "difference": "new_snapshot_review_required"
+    },
+    {
+      "id": "nationalLoan",
+      "url": "https://nmg.mof.gov.cn/tongzhitonggao/202412/t20241204_3948955.htm",
+      "document": "财教〔2024〕188号",
+      "policyIds": [
+        "student-loan",
+        "military-compensation",
+        "military-tuition-waiver",
+        "grassroots-compensation"
+      ],
+      "scope": "本专科国家助学贷款及对应服兵役、基层就业补偿代偿年度上限调整；个体资格、校内流程待核。",
+      "status": "fetched",
+      "httpStatus": 200,
+      "finalUrl": "https://nmg.mof.gov.cn/tongzhitonggao/202412/t20241204_3948955.htm",
+      "contentType": "text/html",
+      "sha256": "d67056a4ec41cc189a821d8b4a21b4d9a9f2cef72649f4cac288f1f0aff93b93",
+      "textSha256": "535d7315ccee0eaf21154cef9bc6dc46cfa14d9c3066275e002823901c6395f8",
+      "textLength": 1011,
+      "difference": "new_snapshot_review_required"
+    },
+    {
+      "id": "cqFunding",
+      "url": "https://czj.cq.gov.cn/zwgk_268/zfxxgkml/zcwj/gfxwj/202209/t20220902_11070427_wap.html",
+      "document": "渝财规〔2022〕6号",
+      "policyIds": [
+        "military-compensation",
+        "military-tuition-waiver",
+        "grassroots-compensation"
+      ],
+      "scope": "资助资金管理制度和适用高校范围；数额应结合后续调整，附件和校内执行待逐条核。",
+      "status": "fetched",
+      "httpStatus": 200,
+      "finalUrl": "https://czj.cq.gov.cn/zwgk_268/zfxxgkml/zcwj/gfxwj/202209/t20220902_11070427_wap.html",
+      "contentType": "text/html",
+      "sha256": "0bad77ea6b010d6ddfbabf3a8f57703952911f93925202c828dfa1ae625c40d6",
+      "textSha256": "83d2c63a8d50669eb43dfd62b4eae650d8e93b2f492349a48a0440c77d4a46ef",
+      "textLength": 30480,
+      "difference": "new_snapshot_review_required"
+    },
+    {
+      "id": "zhumengContext",
+      "url": "https://www.moe.gov.cn/jyb_zzjg/huodong/202402/t20240201_1113785.html",
+      "document": "教育部2024年筑梦奖学金公开活动说明（背景资料）",
+      "policyIds": [
+        "zhumeng-scholarship"
+      ],
+      "scope": "定位教育部项目背景入口，本轮HTTP503未能取得正文；非校级评审文件，本校名额、金额、申请条件待核。",
+      "status": "http_error_review_required",
+      "httpStatus": 503,
+      "error": "HTTP 503；不可据此判定政策失效或撤下",
+      "difference": "manual_review_fetch_failed"
+    },
+    {
+      "id": "greenContext",
+      "url": "https://www.cq.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zdmsxx/jy/jy_ssqk/202410/t20241012_13702006.html",
+      "document": "重庆市政府2024年学生资助公开说明（政策解读）",
+      "policyIds": [
+        "green-channel"
+      ],
+      "scope": "绿色通道制度说明，非本校执行细则。",
+      "status": "fetched",
+      "httpStatus": 200,
+      "finalUrl": "https://www.cq.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zdmsxx/jy/jy_ssqk/202410/t20241012_13702006.html",
+      "contentType": "text/html",
+      "sha256": "de245bc35523bc1fe5561319a36bd65b3f4542a8354542835e076886dcbf50bc",
+      "textSha256": "e8caeedeaa1b9ad38e8f2376ca6bb6a3bbc7ec0cf0c03f028e3d96726d0702b6",
+      "textLength": 2740,
+      "difference": "new_snapshot_review_required"
+    },
+    {
+      "id": "nationalFunding",
+      "url": "https://jkw.mof.gov.cn/zxzyzf/xszzbzjf/202202/t20220223_3789428.htm",
+      "document": "财教〔2021〕310号",
+      "policyIds": [
+        "national-scholarship",
+        "encouragement-scholarship",
+        "national-grant"
+      ],
+      "scope": "正式发布的学生资助资金管理办法通知网页，附件细则尚未逐条核查。",
+      "status": "fetched",
+      "httpStatus": 200,
+      "finalUrl": "https://jkw.mof.gov.cn/zxzyzf/xszzbzjf/202202/t20220223_3789428.htm",
+      "contentType": "text/html",
+      "sha256": "9b458c20ad9428988c6710fe2a4712cb196a3ee5ec879592323e96347a0724a8",
+      "textSha256": "7f6d7ffd9e8d5dec7ce72297a61f017038df824e796fc304973920c543dbff23",
+      "textLength": 684,
+      "difference": "new_snapshot_review_required"
+    }
+  ],
+  "pendingSchoolSources": [
+    {
+      "id": "difficulty-assessment",
+      "basis": "渝工程职院发〔2019〕60号",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "national-scholarship",
+      "basis": "渝工程职院学〔2023〕9号",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "encouragement-scholarship",
+      "basis": "渝工程职院学〔2023〕9号",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "national-grant",
+      "basis": "渝工程职院学〔2023〕9号",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "zhumeng-scholarship",
+      "basis": "中国教育发展基金会（国开行、招商、平安、交通银行捐资，2023年设立）",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "student-loan",
+      "basis": "校园地国家助学贷款及生源地信用助学贷款实施办法（2021年9月施行）",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "military-compensation",
+      "basis": "财教〔2024〕188号",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "military-tuition-waiver",
+      "basis": "财教〔2024〕188号",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "military-grant",
+      "basis": "渝财教〔2024〕172号",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "green-channel",
+      "basis": "教育部保障性制度，学校配套实施",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "grassroots-compensation",
+      "basis": "渝财规〔2022〕6号",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "president-honor",
+      "basis": "渝工程职院发〔2019〕54号",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "comprehensive-scholarship",
+      "basis": "渝工程职院发〔2019〕54号",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "excellence-scholarship",
+      "basis": "渝工程职院发〔2019〕54号",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "progress-scholarship",
+      "basis": "渝工程职院发〔2019〕54号",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "exchange-scholarship",
+      "basis": "渝工程职院发〔2019〕54号",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "tuition-waiver",
+      "basis": "学费减免及新生困难补助实施办法（试行）",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "freshman-subsidy",
+      "basis": "学费减免及新生困难补助实施办法（试行）",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "temporary-subsidy",
+      "basis": "渝工程职院学〔2017〕3号",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "holiday-subsidy",
+      "basis": "学校学生资助工作领导小组讨论决定",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    },
+    {
+      "id": "work-study",
+      "basis": "渝工程职院学〔2021〕8号（2021年修订）",
+      "status": "待核：未取得本校适用的正式制度原文/当年通知",
+      "url": null
+    }
+  ],
+  "notice": "只提供访问、哈希与位置差异线索；不表示政策仍有效或内容已核准。人工确认前不改正式数据。"
+}

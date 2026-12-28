@@ -1,0 +1,2008 @@
+{
+  "schemaVersion": 1,
+  "scope": "仅生成核查清单，不修改政策内容；所有字段为站点现有资料的快照，并非整项事实已核实",
+  "policies": [
+    {
+      "id": "difficulty-assessment",
+      "title": "家庭经济困难学生认定",
+      "category": "国家政策",
+      "recordedBasis": "渝工程职院发〔2019〕60号",
+      "applicableObjectAsRecorded": [
+        "无需其他前置条件，所有学生均可申请",
+        "但申请后续资助（助学金/励志奖学金/学费减免等）必须先通过本认定"
+      ],
+      "amountSummaryAsRecorded": "困难类资助的重要前置条件",
+      "descriptionAsRecorded": "家庭经济困难学生认定是申请国家助学金、国家励志奖学金、学费减免、困难补助等资助项目的基础前提。",
+      "timelineAsRecorded": [
+        {
+          "month": "7-8月",
+          "event": "随录取通知书寄送政策简介和《认定申请表》",
+          "type": "notice"
+        },
+        {
+          "month": "9月初",
+          "event": "开学7天内学生提交认定申请",
+          "type": "student"
+        },
+        {
+          "month": "9月中旬",
+          "event": "班级民主评议→辅导员初审",
+          "type": "counselor"
+        },
+        {
+          "month": "9月20日前",
+          "event": "学院审核及公示（期限待核，以校内通知为准）",
+          "type": "publicity"
+        },
+        {
+          "month": "9月下旬",
+          "event": "资助中心数据比对+汇总",
+          "type": "center"
+        },
+        {
+          "month": "9月底-10月初",
+          "event": "学校公示（市级要求不少于3日）",
+          "type": "publicity"
+        },
+        {
+          "month": "10月中旬",
+          "event": "领导小组审批+系统录入",
+          "type": "leadership"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "学生本人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "班级认定评议小组",
+          "publicity": "评议小组成员名单公示 ≥ 2 个工作日"
+        },
+        {
+          "level": 3,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 4,
+          "role": "二级学院学生干事",
+          "publicity": null
+        },
+        {
+          "level": 5,
+          "role": "二级学院分管资助工作领导",
+          "publicity": null
+        },
+        {
+          "level": 6,
+          "role": "二级学院学生资助认定工作组",
+          "publicity": "学院公示期限待核，按学校通知执行"
+        },
+        {
+          "level": 7,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": null
+        },
+        {
+          "level": 8,
+          "role": "学校学生资助工作领导小组",
+          "publicity": null
+        },
+        {
+          "level": 9,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": "市级结果公示不少于 3 日；以校内通知为准"
+        }
+      ],
+      "upstreamSources": [
+        {
+          "id": "cqRecognition",
+          "document": "渝教财发〔2019〕10号",
+          "level": "重庆市",
+          "url": "https://jw.cq.gov.cn/zwgk/zfxxgkml/zcwj/qtwj/201912/t20191226_3088402_wap.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "第24、25条：申请、学校认定及全流程期限；结果公示最低时长。不代替本校院级细则。"
+        }
+      ],
+      "upstreamStatus": "已定位上位正式文件或官方说明（仅限各来源注明范围，非整项确认）",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "national-scholarship",
+      "title": "国家奖学金",
+      "category": "国家政策",
+      "recordedBasis": "渝工程职院学〔2023〕9号",
+      "applicableObjectAsRecorded": [
+        "二年级及以上全日制在校学生",
+        "成绩排名和综合考评排名均在专业前10%",
+        "无不及格科目",
+        "无违纪处分"
+      ],
+      "amountSummaryAsRecorded": "10000元/年 · 全国12万名",
+      "descriptionAsRecorded": "中央政府出资，高校最高荣誉奖学金。2024年起金额从8000提至10000元/年。名额由上级下达、每年不同，具体以当年学校通知为准。",
+      "timelineAsRecorded": [
+        {
+          "month": "9月初",
+          "event": "教育部下达名额",
+          "type": "notice"
+        },
+        {
+          "month": "9月中旬",
+          "event": "学校发布评审通知",
+          "type": "notice"
+        },
+        {
+          "month": "9月中下旬",
+          "event": "学生提交申请材料",
+          "type": "student"
+        },
+        {
+          "month": "9月底-10月初",
+          "event": "学院初评推荐+学院公示",
+          "type": "counselor"
+        },
+        {
+          "month": "10月中旬",
+          "event": "资助中心复审+校级评审",
+          "type": "center"
+        },
+        {
+          "month": "10月下旬",
+          "event": "领导小组审定→校长办公会决策",
+          "type": "leadership"
+        },
+        {
+          "month": "10月底-11月初",
+          "event": "校内公示（不少于5个工作日）⚠️",
+          "type": "publicity"
+        },
+        {
+          "month": "11月",
+          "event": "上报教育部审批",
+          "type": "center"
+        },
+        {
+          "month": "12月底前",
+          "event": "10000元银行转账至学生银行卡",
+          "type": "notice"
+        },
+        {
+          "month": "12月底-1月",
+          "event": "发放失败→联系学生核实卡号→补发",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "学生本人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "二级学院学生干事+分管领导",
+          "publicity": "学院公示 ≥ 3 个工作日"
+        },
+        {
+          "level": 4,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": null
+        },
+        {
+          "level": 5,
+          "role": "学校评审领导小组/资助工作领导小组",
+          "publicity": null
+        },
+        {
+          "level": 6,
+          "role": "校长办公会",
+          "publicity": null
+        },
+        {
+          "level": 7,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": "校内公示 ≥ 5 个工作日（非自然日）"
+        },
+        {
+          "level": 8,
+          "role": "财务处 + 学生资助管理中心",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [
+        {
+          "id": "nationalAwards",
+          "document": "财教〔2024〕181号",
+          "level": "国家",
+          "url": "https://jkw.mof.gov.cn/zhengcefabu/202410/t20241029_3946420.htm",
+          "alternateOfficialUrl": "https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1779/202410/t20241029_1159726.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "高校本专科国家奖助学金调整文件；校内申请、排序、公示及发放细节待核。"
+        },
+        {
+          "id": "cqAwards",
+          "document": "渝财教〔2024〕172号",
+          "level": "重庆市",
+          "url": "https://czj.cq.gov.cn/zwgk_268/zfxxgkml/zcwj/qtwj/202412/t20241205_13865738.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "高校本专科助学金三档及奖助学金调整。校内执行细节待核。"
+        },
+        {
+          "id": "nationalFunding",
+          "document": "财教〔2021〕310号",
+          "level": "国家",
+          "url": "https://jkw.mof.gov.cn/zxzyzf/xszzbzjf/202202/t20220223_3789428.htm",
+          "alternateOfficialUrl": "https://www.mof.gov.cn/gp/xxgkml/kjs/202202/t20220223_3789426.htm",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "正式发布的学生资助资金管理办法通知网页，附件细则尚未逐条核查。"
+        }
+      ],
+      "upstreamStatus": "已定位上位正式文件或官方说明（仅限各来源注明范围，非整项确认）",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "encouragement-scholarship",
+      "title": "国家励志奖学金",
+      "category": "国家政策",
+      "recordedBasis": "渝工程职院学〔2023〕9号",
+      "applicableObjectAsRecorded": [
+        "二年级及以上全日制在校学生",
+        "已通过本学年家庭经济困难学生认定",
+        "成绩排名位于专业年级前1/3",
+        "无补考、无重修科目"
+      ],
+      "amountSummaryAsRecorded": "6000元/年 · 品学兼优且家庭困难",
+      "descriptionAsRecorded": "中央和地方政府共同出资，奖励资助品学兼优的家庭经济困难学生。2024年起从5000提至6000元/年。",
+      "timelineAsRecorded": [
+        {
+          "month": "9月初",
+          "event": "上级下达名额指标",
+          "type": "notice"
+        },
+        {
+          "month": "9月中旬",
+          "event": "学校发布评审通知",
+          "type": "notice"
+        },
+        {
+          "month": "9月中下旬",
+          "event": "学生提交申请",
+          "type": "student"
+        },
+        {
+          "month": "9月下旬",
+          "event": "班级评议+班级公示（≥2个工作日）⚠️",
+          "type": "publicity"
+        },
+        {
+          "month": "9月底-10月初",
+          "event": "学院审核+学院公示（≥3个工作日）⚠️",
+          "type": "publicity"
+        },
+        {
+          "month": "10月上中旬",
+          "event": "校内公示（≥5个工作日）⚠️",
+          "type": "publicity"
+        },
+        {
+          "month": "10月底",
+          "event": "领导小组审议→校长办公会决策",
+          "type": "leadership"
+        },
+        {
+          "month": "11-12月",
+          "event": "6000元银行转账至学生银行卡",
+          "type": "notice"
+        },
+        {
+          "month": "12月-1月",
+          "event": "发放失败→联系核实→补发",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "学生本人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "班级资助评议小组",
+          "publicity": "班级公示 ≥ 2 个工作日（非自然日）"
+        },
+        {
+          "level": 3,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 4,
+          "role": "二级学院（学生资助工作小组+分管领导）",
+          "publicity": "学院公示 ≥ 3 个工作日（非自然日）"
+        },
+        {
+          "level": 5,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": null
+        },
+        {
+          "level": 6,
+          "role": "学校学生资助工作领导小组",
+          "publicity": null
+        },
+        {
+          "level": 7,
+          "role": "校长办公会",
+          "publicity": null
+        },
+        {
+          "level": 8,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": "校内公示 ≥ 5 个工作日（非自然日）"
+        },
+        {
+          "level": 9,
+          "role": "财务处 + 学生资助管理中心",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [
+        {
+          "id": "nationalAwards",
+          "document": "财教〔2024〕181号",
+          "level": "国家",
+          "url": "https://jkw.mof.gov.cn/zhengcefabu/202410/t20241029_3946420.htm",
+          "alternateOfficialUrl": "https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1779/202410/t20241029_1159726.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "高校本专科国家奖助学金调整文件；校内申请、排序、公示及发放细节待核。"
+        },
+        {
+          "id": "cqAwards",
+          "document": "渝财教〔2024〕172号",
+          "level": "重庆市",
+          "url": "https://czj.cq.gov.cn/zwgk_268/zfxxgkml/zcwj/qtwj/202412/t20241205_13865738.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "高校本专科助学金三档及奖助学金调整。校内执行细节待核。"
+        },
+        {
+          "id": "nationalFunding",
+          "document": "财教〔2021〕310号",
+          "level": "国家",
+          "url": "https://jkw.mof.gov.cn/zxzyzf/xszzbzjf/202202/t20220223_3789428.htm",
+          "alternateOfficialUrl": "https://www.mof.gov.cn/gp/xxgkml/kjs/202202/t20220223_3789426.htm",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "正式发布的学生资助资金管理办法通知网页，附件细则尚未逐条核查。"
+        }
+      ],
+      "upstreamStatus": "已定位上位正式文件或官方说明（仅限各来源注明范围，非整项确认）",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "national-grant",
+      "title": "国家助学金",
+      "category": "国家政策",
+      "recordedBasis": "渝工程职院学〔2023〕9号",
+      "applicableObjectAsRecorded": [
+        "已通过本学年家庭经济困难学生认定",
+        "勤奋学习，积极上进"
+      ],
+      "amountSummaryAsRecorded": "重庆分三档 4900/3700/2900 元/年",
+      "descriptionAsRecorded": "覆盖面最广的资助项目。重庆市2024年秋季起：一等4900元、二等3700元、三等2900元/年。按月发放，一学年按 10 个月计发。",
+      "timelineAsRecorded": [
+        {
+          "month": "9月初",
+          "event": "上级下达资金预算和名额",
+          "type": "notice"
+        },
+        {
+          "month": "9月中旬",
+          "event": "学生提交申请",
+          "type": "student"
+        },
+        {
+          "month": "9月下旬",
+          "event": "班级评议+班级公示（≥2个工作日）⚠️",
+          "type": "publicity"
+        },
+        {
+          "month": "10月初",
+          "event": "学院审核+学院公示（≥3个工作日）⚠️",
+          "type": "publicity"
+        },
+        {
+          "month": "10月下旬",
+          "event": "领导小组审定→校长办公会决策",
+          "type": "leadership"
+        },
+        {
+          "month": "10月底-11月初",
+          "event": "校内公示（≥5个工作日）⚠️",
+          "type": "publicity"
+        },
+        {
+          "month": "评审通过后",
+          "event": "按月足额发放至学生银行卡（一学年10个月）",
+          "type": "notice"
+        },
+        {
+          "month": "每月",
+          "event": "发放失败→联系核实→补发",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "学生本人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "班级资助评议小组",
+          "publicity": "班级公示 ≥ 2 个工作日（非自然日）"
+        },
+        {
+          "level": 3,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 4,
+          "role": "二级学院（学生干事+分管领导+学院资助工作领导小组）",
+          "publicity": "学院公示 ≥ 3 个工作日（非自然日）"
+        },
+        {
+          "level": 5,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": null
+        },
+        {
+          "level": 6,
+          "role": "学校学生资助工作领导小组",
+          "publicity": null
+        },
+        {
+          "level": 7,
+          "role": "校长办公会",
+          "publicity": null
+        },
+        {
+          "level": 8,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": "校内公示 ≥ 5 个工作日（非自然日）"
+        },
+        {
+          "level": 9,
+          "role": "财务处 + 学生资助管理中心",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [
+        {
+          "id": "nationalAwards",
+          "document": "财教〔2024〕181号",
+          "level": "国家",
+          "url": "https://jkw.mof.gov.cn/zhengcefabu/202410/t20241029_3946420.htm",
+          "alternateOfficialUrl": "https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1779/202410/t20241029_1159726.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "高校本专科国家奖助学金调整文件；校内申请、排序、公示及发放细节待核。"
+        },
+        {
+          "id": "cqAwards",
+          "document": "渝财教〔2024〕172号",
+          "level": "重庆市",
+          "url": "https://czj.cq.gov.cn/zwgk_268/zfxxgkml/zcwj/qtwj/202412/t20241205_13865738.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "高校本专科助学金三档及奖助学金调整。校内执行细节待核。"
+        },
+        {
+          "id": "nationalFunding",
+          "document": "财教〔2021〕310号",
+          "level": "国家",
+          "url": "https://jkw.mof.gov.cn/zxzyzf/xszzbzjf/202202/t20220223_3789428.htm",
+          "alternateOfficialUrl": "https://www.mof.gov.cn/gp/xxgkml/kjs/202202/t20220223_3789426.htm",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "正式发布的学生资助资金管理办法通知网页，附件细则尚未逐条核查。"
+        }
+      ],
+      "upstreamStatus": "已定位上位正式文件或官方说明（仅限各来源注明范围，非整项确认）",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "zhumeng-scholarship",
+      "title": "筑梦奖学金",
+      "category": "社会捐资",
+      "recordedBasis": "中国教育发展基金会（国开行、招商、平安、交通银行捐资，2023年设立）",
+      "applicableObjectAsRecorded": [
+        "二年级及以上全日制在校学生",
+        "必须获得过国开行承办的国家助学贷款",
+        "已通过本学年家庭经济困难学生认定",
+        "无不及格科目，成绩优良"
+      ],
+      "amountSummaryAsRecorded": "4000元/年 · 中国教育发展基金会项目",
+      "descriptionAsRecorded": "国家开发银行联合多家银行捐赠设立，面向西部地区高校获得过国开行助学贷款的家庭经济困难学生。2023年设立，已连续实施多届。",
+      "timelineAsRecorded": [
+        {
+          "month": "10月底-11月初",
+          "event": "学校发布筑梦奖学金评审通知",
+          "type": "notice"
+        },
+        {
+          "month": "11月上旬",
+          "event": "学生提交申请材料",
+          "type": "student"
+        },
+        {
+          "month": "11月上旬",
+          "event": "学院审核推荐",
+          "type": "counselor"
+        },
+        {
+          "month": "11月中旬",
+          "event": "校内公示≥5个工作日",
+          "type": "publicity"
+        },
+        {
+          "month": "11月下旬",
+          "event": "学生处评审上报基金会",
+          "type": "center"
+        },
+        {
+          "month": "次年1月10日前",
+          "event": "4000元银行转账至学生卡",
+          "type": "notice"
+        },
+        {
+          "month": "12月-1月",
+          "event": "发放失败→核实→补发",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "学生本人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "二级学院（学生干事+分管领导+学院资助工作领导小组）",
+          "publicity": "学院公示 2 天"
+        },
+        {
+          "level": 4,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": "校内公示 5 个工作日"
+        },
+        {
+          "level": 5,
+          "role": "财务处 + 学生资助管理中心",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [
+        {
+          "id": "zhumengContext",
+          "document": "教育部2024年筑梦奖学金公开活动说明（背景资料）",
+          "level": "国家公开说明",
+          "url": "https://www.moe.gov.cn/jyb_zzjg/huodong/202402/t20240201_1113785.html",
+          "reviewedOn": null,
+          "reviewedScope": "定位教育部项目背景入口，本轮HTTP503未能取得正文；非校级评审文件，本校名额、金额、申请条件待核。"
+        }
+      ],
+      "upstreamStatus": "已定位上位正式文件或官方说明（仅限各来源注明范围，非整项确认）",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "student-loan",
+      "title": "生源地信用助学贷款",
+      "category": "国家政策",
+      "recordedBasis": "校园地国家助学贷款及生源地信用助学贷款实施办法（2021年9月施行）",
+      "applicableObjectAsRecorded": [
+        "中国国籍，全日制在校学生",
+        "家庭经济困难",
+        "有共同借款人"
+      ],
+      "amountSummaryAsRecorded": "最多20000元/年 · 在校期间财政贴息",
+      "descriptionAsRecorded": "在户籍所在县（市、区）办理，国开行等金融机构发放。在校期间全额财政贴息，毕业后5年还本宽限期。学校无校内贷款。",
+      "timelineAsRecorded": [
+        {
+          "month": "5-6月",
+          "event": "贷款毕业生毕业确认",
+          "type": "notice"
+        },
+        {
+          "month": "6月",
+          "event": "在校生网上办理续贷",
+          "type": "student"
+        },
+        {
+          "month": "7-9月",
+          "event": "到户籍地办理生源地贷款",
+          "type": "student"
+        },
+        {
+          "month": "8-9月",
+          "event": "上交《贷款受理证明》",
+          "type": "student"
+        },
+        {
+          "month": "9-10月",
+          "event": "学校录入电子回执",
+          "type": "center"
+        },
+        {
+          "month": "11-12月",
+          "event": "贷款发放至学校（每学年最多 20000 元）",
+          "type": "notice"
+        },
+        {
+          "month": "12月",
+          "event": "扣学费住宿费后返还剩余资金",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "学生本人+共同借款人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "二级学院学生干事",
+          "publicity": null
+        },
+        {
+          "level": 4,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": null
+        },
+        {
+          "level": 5,
+          "role": "学校学生资助工作领导小组",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [
+        {
+          "id": "nationalLoan",
+          "document": "财教〔2024〕188号",
+          "level": "国家",
+          "url": "https://nmg.mof.gov.cn/tongzhitonggao/202412/t20241204_3948955.htm",
+          "alternateOfficialUrl": "https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1779/202411/t20241104_1160686.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "本专科国家助学贷款及对应服兵役、基层就业补偿代偿年度上限调整；个体资格、校内流程待核。"
+        }
+      ],
+      "upstreamStatus": "已定位上位正式文件或官方说明（仅限各来源注明范围，非整项确认）",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "military-compensation",
+      "title": "服兵役学费补偿/贷款代偿",
+      "category": "国家政策",
+      "recordedBasis": "财教〔2024〕188号",
+      "applicableObjectAsRecorded": [
+        "应征入伍服义务兵役或直招士官",
+        "全日制在校生或毕业生",
+        "入伍地为学校或户籍所在地"
+      ],
+      "amountSummaryAsRecorded": "入伍时申请 · 每学年最多20000元",
+      "descriptionAsRecorded": "应征入伍服义务兵役或直招士官的学生，国家对其在校期间的学费进行补偿，或对其国家助学贷款进行代偿。",
+      "timelineAsRecorded": [
+        {
+          "month": "入伍前",
+          "event": "学生填写并提交《申请表Ⅰ》",
+          "type": "student"
+        },
+        {
+          "month": "入伍前",
+          "event": "学校审核盖章→征兵办盖章",
+          "type": "center"
+        },
+        {
+          "month": "入伍后",
+          "event": "申请表+入伍通知书寄回学校",
+          "type": "student"
+        },
+        {
+          "month": "入伍当年",
+          "event": "补偿款银行转账 / 代偿款划付国开行",
+          "type": "notice"
+        },
+        {
+          "month": "发放后",
+          "event": "发放失败→核实→补发",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "学生本人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": null
+        },
+        {
+          "level": 4,
+          "role": "学校学生资助工作领导小组",
+          "publicity": null
+        },
+        {
+          "level": 5,
+          "role": "财务处",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [
+        {
+          "id": "nationalLoan",
+          "document": "财教〔2024〕188号",
+          "level": "国家",
+          "url": "https://nmg.mof.gov.cn/tongzhitonggao/202412/t20241204_3948955.htm",
+          "alternateOfficialUrl": "https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1779/202411/t20241104_1160686.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "本专科国家助学贷款及对应服兵役、基层就业补偿代偿年度上限调整；个体资格、校内流程待核。"
+        },
+        {
+          "id": "cqFunding",
+          "document": "渝财规〔2022〕6号",
+          "level": "重庆市",
+          "url": "https://czj.cq.gov.cn/zwgk_268/zfxxgkml/zcwj/gfxwj/202209/t20220902_11070427_wap.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "资助资金管理制度和适用高校范围；数额应结合后续调整，附件和校内执行待逐条核。"
+        }
+      ],
+      "upstreamStatus": "已定位上位正式文件或官方说明（仅限各来源注明范围，非整项确认）",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "military-tuition-waiver",
+      "title": "退役复学学费减免",
+      "category": "国家政策",
+      "recordedBasis": "财教〔2024〕188号",
+      "applicableObjectAsRecorded": [
+        "退役后自愿回校复学或通过高考/高职分类考试入学",
+        "全日制在校学生",
+        "退役证书齐全"
+      ],
+      "amountSummaryAsRecorded": "退役后回校 · 逐年减免 · 每学年最多20000元",
+      "descriptionAsRecorded": "退役后自愿回校复学或通过高考/高职分类考试入学的学生，国家逐年减免在校期间学费。本专科生每学年最多 20000 元。与学费补偿不同，这是退役后才申请的。",
+      "timelineAsRecorded": [
+        {
+          "month": "退役复学/入学时",
+          "event": "提交《申请表Ⅱ》+退役证书",
+          "type": "student"
+        },
+        {
+          "month": "审核通过后",
+          "event": "逐年减免学费",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "学生本人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": null
+        },
+        {
+          "level": 4,
+          "role": "学校学生资助工作领导小组",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [
+        {
+          "id": "nationalLoan",
+          "document": "财教〔2024〕188号",
+          "level": "国家",
+          "url": "https://nmg.mof.gov.cn/tongzhitonggao/202412/t20241204_3948955.htm",
+          "alternateOfficialUrl": "https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1779/202411/t20241104_1160686.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "本专科国家助学贷款及对应服兵役、基层就业补偿代偿年度上限调整；个体资格、校内流程待核。"
+        },
+        {
+          "id": "cqFunding",
+          "document": "渝财规〔2022〕6号",
+          "level": "重庆市",
+          "url": "https://czj.cq.gov.cn/zwgk_268/zfxxgkml/zcwj/gfxwj/202209/t20220902_11070427_wap.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "资助资金管理制度和适用高校范围；数额应结合后续调整，附件和校内执行待逐条核。"
+        }
+      ],
+      "upstreamStatus": "已定位上位正式文件或官方说明（仅限各来源注明范围，非整项确认）",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "military-grant",
+      "title": "退役士兵国家助学金",
+      "category": "国家政策",
+      "recordedBasis": "渝财教〔2024〕172号",
+      "applicableObjectAsRecorded": [
+        "全日制在校退役士兵学生（所有年级）",
+        "退役后复学或入学"
+      ],
+      "amountSummaryAsRecorded": "3700元/年 · 所有在校退役士兵均可享受",
+      "descriptionAsRecorded": "全日制在校退役士兵学生全部享受国家助学金。2024年秋季起从3300提至3700元/年。按月发放，一学年 10 个月，每月 370 元。与普通国家助学金不冲突。",
+      "timelineAsRecorded": [
+        {
+          "month": "每学期（秋季）",
+          "event": "集中申报+补报。学院逐一排查通知",
+          "type": "notice"
+        },
+        {
+          "month": "申报后",
+          "event": "学院及部门公示 3 天",
+          "type": "publicity"
+        },
+        {
+          "month": "公示后",
+          "event": "全校公示 ≥ 5 个工作日",
+          "type": "publicity"
+        },
+        {
+          "month": "每月",
+          "event": "通过重庆市统发系统按月发放至学生卡",
+          "type": "notice"
+        },
+        {
+          "month": "发放后",
+          "event": "发放失败→核实→补发",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "学生本人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "二级学院（学生资助工作小组+学籍科/武装部）",
+          "publicity": "学院及部门公示 3 天"
+        },
+        {
+          "level": 4,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": "全校公示 ≥ 5 个工作日"
+        },
+        {
+          "level": 5,
+          "role": "学校资助工作领导小组/校长办公会",
+          "publicity": null
+        },
+        {
+          "level": 6,
+          "role": "财务处 + 学生资助管理中心",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [
+        {
+          "id": "cqAwards",
+          "document": "渝财教〔2024〕172号",
+          "level": "重庆市",
+          "url": "https://czj.cq.gov.cn/zwgk_268/zfxxgkml/zcwj/qtwj/202412/t20241205_13865738.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "高校本专科助学金三档及奖助学金调整。校内执行细节待核。"
+        },
+        {
+          "id": "nationalAwards",
+          "document": "财教〔2024〕181号",
+          "level": "国家",
+          "url": "https://jkw.mof.gov.cn/zhengcefabu/202410/t20241029_3946420.htm",
+          "alternateOfficialUrl": "https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1779/202410/t20241029_1159726.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "高校本专科国家奖助学金调整文件；校内申请、排序、公示及发放细节待核。"
+        }
+      ],
+      "upstreamStatus": "已定位上位正式文件或官方说明（仅限各来源注明范围，非整项确认）",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "green-channel",
+      "title": "绿色通道",
+      "category": "国家政策",
+      "recordedBasis": "教育部保障性制度，学校配套实施",
+      "applicableObjectAsRecorded": [
+        "被学校正式录取的新生",
+        "家庭经济困难，暂时无法足额缴费",
+        "无需预先通过困难认定"
+      ],
+      "amountSummaryAsRecorded": "先入学后缴费 · 仅限新生",
+      "descriptionAsRecorded": "家庭经济困难新生凭相关证明先办入学手续，暂缓缴纳学费和住宿费，入学后再根据情况采取资助措施。报到当天现场办理。",
+      "timelineAsRecorded": [
+        {
+          "month": "8月底",
+          "event": "绿道方案制定+场地布置",
+          "type": "center"
+        },
+        {
+          "month": "9月初",
+          "event": "新生报到日·绿道现场办理",
+          "type": "all"
+        },
+        {
+          "month": "9月中下旬",
+          "event": "后续资助衔接",
+          "type": "center"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "新生本人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": null
+        },
+        {
+          "level": 4,
+          "role": "学校学生资助工作领导小组",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [
+        {
+          "id": "greenContext",
+          "document": "重庆市政府2024年学生资助公开说明（政策解读）",
+          "level": "重庆市公开说明",
+          "url": "https://www.cq.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zdmsxx/jy/jy_ssqk/202410/t20241012_13702006.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "绿色通道制度说明，非本校执行细则。"
+        }
+      ],
+      "upstreamStatus": "已定位上位正式文件或官方说明（仅限各来源注明范围，非整项确认）",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "grassroots-compensation",
+      "title": "基层就业学费补偿贷款代偿",
+      "category": "国家政策",
+      "recordedBasis": "渝财规〔2022〕6号",
+      "applicableObjectAsRecorded": [
+        "重庆市户籍+市属高校全日制应届毕业生",
+        "到20个原扶贫重点区县基层单位就业",
+        "连续服务满3年",
+        "家庭经济困难"
+      ],
+      "amountSummaryAsRecorded": "重庆基层服务满3年",
+      "descriptionAsRecorded": "重庆户籍市属高校困难毕业生到原扶贫重点区县基层单位就业，服务满3年可获得学费补偿和国家助学贷款代偿。本专科生每学年最多 12000 元（重庆市级标准）。",
+      "timelineAsRecorded": [
+        {
+          "month": "5-6月",
+          "event": "毕业季宣传动员",
+          "type": "notice"
+        },
+        {
+          "month": "8月31日前",
+          "event": "毕业生提交申请材料",
+          "type": "student"
+        },
+        {
+          "month": "9月10日前",
+          "event": "区县资助中心初审",
+          "type": "center"
+        },
+        {
+          "month": "11月",
+          "event": "学校汇总上报",
+          "type": "center"
+        },
+        {
+          "month": "12月",
+          "event": "补偿资金发放",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "毕业生本人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": null
+        },
+        {
+          "level": 4,
+          "role": "学校学生资助工作领导小组",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [
+        {
+          "id": "cqFunding",
+          "document": "渝财规〔2022〕6号",
+          "level": "重庆市",
+          "url": "https://czj.cq.gov.cn/zwgk_268/zfxxgkml/zcwj/gfxwj/202209/t20220902_11070427_wap.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "资助资金管理制度和适用高校范围；数额应结合后续调整，附件和校内执行待逐条核。"
+        },
+        {
+          "id": "nationalLoan",
+          "document": "财教〔2024〕188号",
+          "level": "国家",
+          "url": "https://nmg.mof.gov.cn/tongzhitonggao/202412/t20241204_3948955.htm",
+          "alternateOfficialUrl": "https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1779/202411/t20241104_1160686.html",
+          "reviewedOn": "2026-12-27",
+          "reviewedScope": "本专科国家助学贷款及对应服兵役、基层就业补偿代偿年度上限调整；个体资格、校内流程待核。"
+        }
+      ],
+      "upstreamStatus": "已定位上位正式文件或官方说明（仅限各来源注明范围，非整项确认）",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "president-honor",
+      "title": "校长荣誉奖学金",
+      "category": "校内政策",
+      "recordedBasis": "渝工程职院发〔2019〕54号",
+      "applicableObjectAsRecorded": [
+        "全日制在籍学生或学生团队",
+        "满足五项获奖条件之一",
+        "未受任何纪律处分"
+      ],
+      "amountSummaryAsRecorded": "个人 1 万 · 团队 1.5–2 万",
+      "descriptionAsRecorded": "校内最高荣誉奖学金。优中选优、宁缺毋滥，不设名额限制。每年3月评选上一年度。校长办公会终审。",
+      "timelineAsRecorded": [
+        {
+          "month": "每年3月",
+          "event": "评选启动，学院推荐候选人",
+          "type": "notice"
+        },
+        {
+          "month": "每年3-4月",
+          "event": "评审工作组评审",
+          "type": "center"
+        },
+        {
+          "month": "每年3-4月",
+          "event": "全校公示5天",
+          "type": "publicity"
+        },
+        {
+          "month": "每年4月",
+          "event": "校长办公会终审",
+          "type": "leadership"
+        },
+        {
+          "month": "每年4-5月",
+          "event": "奖金银行转账至学生卡",
+          "type": "notice"
+        },
+        {
+          "month": "发放后",
+          "event": "发放失败→核实→补发",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "学生/团队",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "二级学院/职能部门",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "学生处（学生资助管理中心）",
+          "publicity": null
+        },
+        {
+          "level": 4,
+          "role": "校长荣誉奖学金评审工作组",
+          "publicity": null
+        },
+        {
+          "level": 5,
+          "role": "学生处",
+          "publicity": "全校公示 5 天（自然日）"
+        },
+        {
+          "level": 6,
+          "role": "校长办公会",
+          "publicity": null
+        },
+        {
+          "level": 7,
+          "role": "财务处 + 学生处",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [],
+      "upstreamStatus": "未核实适用权威原文",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "comprehensive-scholarship",
+      "title": "学习综合奖学金",
+      "category": "校内政策",
+      "recordedBasis": "渝工程职院发〔2019〕54号",
+      "applicableObjectAsRecorded": [
+        "德育考核优秀",
+        "体育考核达标",
+        "无补考",
+        "无旷课",
+        "无处分"
+      ],
+      "amountSummaryAsRecorded": "甲2000元/乙1500元 · 覆盖班级人数10%",
+      "descriptionAsRecorded": "覆盖全班10%的综合性奖学金。甲等2000元/学年（4%），乙等1500元/学年（6%）。与国奖/励志奖互斥。每学年评选一次。",
+      "timelineAsRecorded": [
+        {
+          "month": "9-10月",
+          "event": "与国家奖助学金同步评选",
+          "type": "notice"
+        },
+        {
+          "month": "9-10月",
+          "event": "学院公示≥3天",
+          "type": "publicity"
+        },
+        {
+          "month": "10-11月",
+          "event": "奖金银行转账至学生卡",
+          "type": "notice"
+        },
+        {
+          "month": "发放后",
+          "event": "发放失败→核实→补发",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "班级",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "二级学院学生工作领导小组",
+          "publicity": "学院公示 ≥ 3 天（自然日）"
+        },
+        {
+          "level": 4,
+          "role": "学生处（学生资助管理中心）",
+          "publicity": null
+        },
+        {
+          "level": 5,
+          "role": "财务处",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [],
+      "upstreamStatus": "未核实适用权威原文",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "excellence-scholarship",
+      "title": "学习优胜奖学金",
+      "category": "校内政策",
+      "recordedBasis": "渝工程职院发〔2019〕54号",
+      "applicableObjectAsRecorded": [
+        "班级第1名",
+        "无补考",
+        "无旷课",
+        "无处分"
+      ],
+      "amountSummaryAsRecorded": "1000元/学期 · 班级第1名",
+      "descriptionAsRecorded": "奖励各班每学期学习成绩排名第1名的学生（含并列）。每学期1000元。无补考+无旷课+无处分方可获得。",
+      "timelineAsRecorded": [
+        {
+          "month": "每学期初（3月/9月）",
+          "event": "开学两周内学院上报上学期获奖名单",
+          "type": "notice"
+        },
+        {
+          "month": "每学期初",
+          "event": "学院公示≥3天→学生处复核",
+          "type": "notice"
+        },
+        {
+          "month": "复核后",
+          "event": "1000元银行转账至学生卡",
+          "type": "notice"
+        },
+        {
+          "month": "发放后",
+          "event": "发放失败→核实→补发",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "班级",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "二级学院",
+          "publicity": "学院公示 ≥ 3 天（自然日）"
+        },
+        {
+          "level": 4,
+          "role": "学生处（学生资助管理中心）",
+          "publicity": null
+        },
+        {
+          "level": 5,
+          "role": "财务处",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [],
+      "upstreamStatus": "未核实适用权威原文",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "progress-scholarship",
+      "title": "学习进步奖学金",
+      "category": "校内政策",
+      "recordedBasis": "渝工程职院发〔2019〕54号",
+      "applicableObjectAsRecorded": [
+        "进步≥10名，班级进步最多的2人",
+        "无补考",
+        "无旷课",
+        "无处分"
+      ],
+      "amountSummaryAsRecorded": "600元/学期 · 排名进步≥10位",
+      "descriptionAsRecorded": "奖励各班每学期成绩排名进步最多的2名学生（进步≥10名）。每学期600元。无补考+无旷课+无处分方可获得。",
+      "timelineAsRecorded": [
+        {
+          "month": "每学期初（3月/9月）",
+          "event": "开学两周内学院上报上学期获奖名单",
+          "type": "notice"
+        },
+        {
+          "month": "每学期初",
+          "event": "学院公示≥3天→学生处复核",
+          "type": "notice"
+        },
+        {
+          "month": "复核后",
+          "event": "600元银行转账至学生卡",
+          "type": "notice"
+        },
+        {
+          "month": "发放后",
+          "event": "发放失败→核实→补发",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "班级",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "二级学院",
+          "publicity": "学院公示 ≥ 3 天（自然日）"
+        },
+        {
+          "level": 4,
+          "role": "学生处（学生资助管理中心）",
+          "publicity": null
+        },
+        {
+          "level": 5,
+          "role": "财务处",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [],
+      "upstreamStatus": "未核实适用权威原文",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "exchange-scholarship",
+      "title": "交换生专项奖学金",
+      "category": "校内政策",
+      "recordedBasis": "渝工程职院发〔2019〕54号",
+      "applicableObjectAsRecorded": [
+        "通过学校选拔参加境外交换生学习",
+        "按规定完成交流计划",
+        "考核合格"
+      ],
+      "amountSummaryAsRecorded": "按交换期间学费发放",
+      "descriptionAsRecorded": "鼓励优秀学生参与境外交换生学习。奖励金额为交换期间对应本学年缴纳的学费，按月计算。",
+      "timelineAsRecorded": [
+        {
+          "month": "每批次交换结束",
+          "event": "国际处提供名单→学生处复核发放",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "学生本人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "国际交流合作处",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "学生处（学生资助管理中心）",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [],
+      "upstreamStatus": "未核实适用权威原文",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "tuition-waiver",
+      "title": "学费减免",
+      "category": "校内政策",
+      "recordedBasis": "学费减免及新生困难补助实施办法（试行）",
+      "applicableObjectAsRecorded": [
+        "已通过家庭经济困难学生认定",
+        "提供相应证明材料",
+        "不超过在校生千分之五"
+      ],
+      "amountSummaryAsRecorded": "最多可全免 · 不超过在校生千分之五",
+      "descriptionAsRecorded": "学校为烈士子女、孤儿、残疾学生、重大疾病等特殊困难学生提供学费减免。每年3月申请。不超过在校生千分之五。",
+      "timelineAsRecorded": [
+        {
+          "month": "每年3月",
+          "event": "学费减免申请集中受理",
+          "type": "student"
+        },
+        {
+          "month": "每年3-4月",
+          "event": "学院公示≥3个工作日→全校公示≥5个工作日",
+          "type": "publicity"
+        },
+        {
+          "month": "每年4月",
+          "event": "领导小组审批",
+          "type": "leadership"
+        },
+        {
+          "month": "每年4-5月",
+          "event": "财务处在缴费系统直接减免",
+          "type": "notice"
+        },
+        {
+          "month": "缴费时",
+          "event": "学生核对减免金额→异常联系资助中心",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "学生本人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "二级学院学生工作领导小组",
+          "publicity": "学院公示 ≥ 3 个工作日"
+        },
+        {
+          "level": 4,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": "全校公示 ≥ 5 个工作日"
+        },
+        {
+          "level": 5,
+          "role": "学校学生资助工作领导小组",
+          "publicity": null
+        },
+        {
+          "level": 6,
+          "role": "财务处",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [],
+      "upstreamStatus": "未核实适用权威原文",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "freshman-subsidy",
+      "title": "新生困难补助",
+      "category": "校内政策",
+      "recordedBasis": "学费减免及新生困难补助实施办法（试行）",
+      "applicableObjectAsRecorded": [
+        "全日制家庭经济困难新生",
+        "已通过困难认定",
+        "不超过新生千分之六"
+      ],
+      "amountSummaryAsRecorded": "不超过新生千分之六 · 每年9月申请",
+      "descriptionAsRecorded": "为家庭经济困难新生提供的专项补助。每年9月新生报到后申请。不超过新生千分之六。标准与学费减免分档相同。",
+      "timelineAsRecorded": [
+        {
+          "month": "每年9月",
+          "event": "新生困难补助申请受理",
+          "type": "student"
+        },
+        {
+          "month": "每年10月",
+          "event": "学院公示≥3个工作日→全校公示≥5个工作日",
+          "type": "publicity"
+        },
+        {
+          "month": "每年10-11月",
+          "event": "补助金银行转账至新生银行卡",
+          "type": "notice"
+        },
+        {
+          "month": "发放后",
+          "event": "发放失败→核实→补发",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "新生本人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "二级学院学生工作领导小组",
+          "publicity": "学院公示 ≥ 3 个工作日"
+        },
+        {
+          "level": 4,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": "全校公示 ≥ 5 个工作日"
+        },
+        {
+          "level": 5,
+          "role": "学校学生资助工作领导小组",
+          "publicity": null
+        },
+        {
+          "level": 6,
+          "role": "财务处 + 学生资助管理中心",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [],
+      "upstreamStatus": "未核实适用权威原文",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "temporary-subsidy",
+      "title": "临时困难补助",
+      "category": "校内政策",
+      "recordedBasis": "渝工程职院学〔2017〕3号",
+      "applicableObjectAsRecorded": [
+        "遭遇突发困难",
+        "无需预先通过困难认定"
+      ],
+      "amountSummaryAsRecorded": "200-3000元/次 · 全年随时申请",
+      "descriptionAsRecorded": "因突发原因造成家庭经济特别困难的学生可随时申请。一次200-3000元，学年累计不超过 5000 元。特殊情况由领导小组讨论。",
+      "timelineAsRecorded": [
+        {
+          "month": "全年",
+          "event": "随时申请→随时审批→及时发放（不超过 5 个工作日）",
+          "type": "notice"
+        },
+        {
+          "month": "发放后",
+          "event": "学生签收确认 / 银行到账确认",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "学生本人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "二级学院分管学生工作领导",
+          "publicity": null
+        },
+        {
+          "level": 4,
+          "role": "学生处（学生资助管理中心）",
+          "publicity": null
+        },
+        {
+          "level": 5,
+          "role": "学校学生资助工作领导小组",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [],
+      "upstreamStatus": "未核实适用权威原文",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "holiday-subsidy",
+      "title": "节假日慰问金",
+      "category": "校内政策",
+      "recordedBasis": "学校学生资助工作领导小组讨论决定",
+      "applicableObjectAsRecorded": [
+        "已通过家庭经济困难学生认定"
+      ],
+      "amountSummaryAsRecorded": "标准每年由领导小组确定",
+      "descriptionAsRecorded": "学校在重要节假日为家庭经济困难学生发放慰问金。具体标准由学校学生资助工作领导小组根据当年情况讨论确定。",
+      "timelineAsRecorded": [
+        {
+          "month": "重要节假日",
+          "event": "慰问金发放",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "学校学生资助工作领导小组",
+          "publicity": null
+        },
+        {
+          "level": 4,
+          "role": "辅导员/班主任 + 学生处",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [],
+      "upstreamStatus": "未核实适用权威原文",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    },
+    {
+      "id": "work-study",
+      "title": "勤工助学",
+      "category": "校内政策",
+      "recordedBasis": "渝工程职院学〔2021〕8号（2021年修订）",
+      "applicableObjectAsRecorded": [
+        "全日制在校学生",
+        "学有余力，不影响学习",
+        "家庭经济困难学生优先"
+      ],
+      "amountSummaryAsRecorded": "约400个岗位 · 按小时/月计酬",
+      "descriptionAsRecorded": "学生利用课余时间通过劳动获取合法报酬。全校约400个岗位，全年发放超170-200万元。家庭经济困难学生优先。",
+      "timelineAsRecorded": [
+        {
+          "month": "每学期初",
+          "event": "集中发布约400个岗位招聘",
+          "type": "notice"
+        },
+        {
+          "month": "每学期初",
+          "event": "申请→面试→签四方协议",
+          "type": "student"
+        },
+        {
+          "month": "每月1-5日",
+          "event": "用人单位报送薪酬",
+          "type": "center"
+        },
+        {
+          "month": "每月10日前",
+          "event": "资助中心发薪到银行卡",
+          "type": "notice"
+        }
+      ],
+      "procedureLevelsAsRecorded": [
+        {
+          "level": 1,
+          "role": "学生本人",
+          "publicity": null
+        },
+        {
+          "level": 2,
+          "role": "辅导员/班主任",
+          "publicity": null
+        },
+        {
+          "level": 3,
+          "role": "二级学院",
+          "publicity": null
+        },
+        {
+          "level": 4,
+          "role": "校内各用人单位",
+          "publicity": null
+        },
+        {
+          "level": 5,
+          "role": "学生资助管理中心（学生处）",
+          "publicity": null
+        },
+        {
+          "level": 6,
+          "role": "学校学生资助工作领导小组",
+          "publicity": null
+        }
+      ],
+      "upstreamSources": [],
+      "upstreamStatus": "未核实适用权威原文",
+      "schoolReviewStatus": "待核：未取得本校适用的正式制度原文/当年通知",
+      "schoolOfficialUrl": null,
+      "schoolLastReviewed": null,
+      "fullPolicyLastReviewed": null
+    }
+  ],
+  "annualScheduleAsRecorded": [
+    {
+      "month": "1月",
+      "events": [
+        {
+          "title": "期末考试期间关注困难学生",
+          "desc": "了解寒假返乡困难"
+        }
+      ]
+    },
+    {
+      "month": "2-3月",
+      "events": [
+        {
+          "title": "春季国家助学金发放",
+          "desc": "按月发放，3—7月每月490/370/290元"
+        },
+        {
+          "title": "学费减免申请",
+          "desc": "每年3月集中受理（不超过在校生千分之五）"
+        },
+        {
+          "title": "校长荣誉奖学金评选启动",
+          "desc": "3月评选上一年度→校长办公会终审"
+        },
+        {
+          "title": "勤工助学岗位轮换/招聘",
+          "desc": "学期初集中安排"
+        }
+      ]
+    },
+    {
+      "month": "4月",
+      "events": [
+        {
+          "title": "春季困难学生动态调整",
+          "desc": "家庭变化可申请认定等级调整"
+        },
+        {
+          "title": "学费减免：学院≥3天→全校≥5天",
+          "desc": "→领导小组审批→财务处办理"
+        },
+        {
+          "title": "校长荣誉奖：全校公示5天→校长办公会",
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "month": "5月",
+      "events": [
+        {
+          "title": "贷款毕业生毕业确认",
+          "desc": "网上完成毕业确认⚠️"
+        },
+        {
+          "title": "诚信还款教育",
+          "desc": ""
+        },
+        {
+          "title": "基层就业补偿宣传",
+          "desc": "面向应届毕业生"
+        }
+      ]
+    },
+    {
+      "month": "6月",
+      "events": [
+        {
+          "title": "在校生生源地贷款续贷",
+          "desc": "通知暑假网上办理"
+        },
+        {
+          "title": "毕业生基层就业申请",
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "month": "7-8月",
+      "events": [
+        {
+          "title": "新生录取通知书寄送",
+          "desc": "随寄资助政策简介+《困难认定申请表》"
+        },
+        {
+          "title": "生源地贷款办理",
+          "desc": "7-9月户籍地办理，每学年最多 20000 元"
+        },
+        {
+          "title": "困难认定准备",
+          "desc": "制定新学年方案"
+        }
+      ]
+    },
+    {
+      "month": "9月",
+      "events": [
+        {
+          "title": "绿色通道迎新",
+          "desc": "报到当天现场办理⚠️关键节点"
+        },
+        {
+          "title": "困难认定启动",
+          "desc": "开学7日内申请，20日内完成学校认定环节；原则上30日内完成全流程"
+        },
+        {
+          "title": "国奖/励志奖/助学金申请",
+          "desc": "学生提交材料"
+        },
+        {
+          "title": "学习综合/优胜/进步奖学金评选",
+          "desc": "班级评选"
+        },
+        {
+          "title": "新生困难补助受理",
+          "desc": "不超过新生千分之六"
+        },
+        {
+          "title": "生源地贷款回执录入",
+          "desc": "10个工作日内"
+        },
+        {
+          "title": "勤工助学岗位招聘",
+          "desc": "约400个岗位"
+        }
+      ]
+    },
+    {
+      "month": "10月",
+      "events": [
+        {
+          "title": "困难认定：学院公示期限待核；市级结果公示不少于3日",
+          "desc": "⚠️"
+        },
+        {
+          "title": "国家奖学金：校内≥5个工作日",
+          "desc": "⚠️"
+        },
+        {
+          "title": "国家励志奖学金：班级≥2天→学院≥3天→校内≥5天",
+          "desc": "⚠️"
+        },
+        {
+          "title": "国家助学金：班级≥2天→学院≥3天→校内≥5天",
+          "desc": "⚠️"
+        },
+        {
+          "title": "学习综合奖学金学院公示",
+          "desc": "≥3天"
+        },
+        {
+          "title": "新生困难补助公示审批",
+          "desc": ""
+        }
+      ]
+    },
+    {
+      "month": "11月",
+      "events": [
+        {
+          "title": "国奖/励志奖/助学金上报",
+          "desc": "全国系统"
+        },
+        {
+          "title": "国家助学金按月发放",
+          "desc": "秋季学期逐月计发"
+        },
+        {
+          "title": "筑梦奖学金评审+公示",
+          "desc": "≥5个工作日"
+        },
+        {
+          "title": "生源地贷款发放",
+          "desc": "每学年最多 20000 元"
+        },
+        {
+          "title": "基层就业补偿上报",
+          "desc": "11月15日前"
+        }
+      ]
+    },
+    {
+      "month": "12月",
+      "events": [
+        {
+          "title": "国家奖学金10000元发放",
+          "desc": "12月底前"
+        },
+        {
+          "title": "国家励志奖学金6000元发放",
+          "desc": "12月底前"
+        },
+        {
+          "title": "筑梦奖学金4000元发放",
+          "desc": ""
+        },
+        {
+          "title": "基层就业补偿发放",
+          "desc": ""
+        },
+        {
+          "title": "贷款资金核对返还",
+          "desc": "扣学费后剩余返还学生"
+        },
+        {
+          "title": "年度资助工作总结",
+          "desc": ""
+        }
+      ]
+    }
+  ]
+}

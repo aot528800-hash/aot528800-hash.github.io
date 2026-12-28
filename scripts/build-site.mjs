@@ -9,8 +9,10 @@ import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync,
 import { dirname } from 'node:path'
 import { join } from 'node:path'
 import { marked } from 'marked'
-import { annualSchedule, policyCategories } from '../src/data/policies.js'
-import { relatedPolicies, relationReason, searchPolicies, SEARCH_ALIASES } from '../src/lib/policy.js'
+import { annualSchedule, policyCategories as originalPolicies } from '../src/data/policies.js'
+import { webPolicies, policyReview, OFFICIAL_SOURCES } from '../src/data/policy-review.js'
+const policyCategories = webPolicies(originalPolicies)
+import { relatedPolicies, relationReason, searchPolicies, SEARCH_INTENTS } from '../src/lib/policy.js'
 import { COLUMN_META } from './column-data.mjs'
 
 marked.setOptions({ gfm: true, breaks: true })
@@ -87,17 +89,6 @@ const esc = (s) =>
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
-
-// 站点层修正（不改 App 的 policies.js，只影响网页输出）
-// 依据：学生资助管理中心业务全景总表 将其归入「四、校内及社会奖助学金」，依据为「捐资方协议」
-const POLICY_OVERRIDES = {
-  'zhumeng-scholarship': {
-    subtitle: '4000元/年 · 中国教育发展基金会项目',
-  },
-  'president-honor': {
-    subtitle: '个人 1 万 · 团队 1.5–2 万',
-  },
-}
 
 const byId = (id) => policyCategories.find((p) => p.id === id)
 
@@ -200,10 +191,6 @@ function buildYearSchedule() {
   })
 }
 
-for (const [id, patch] of Object.entries(POLICY_OVERRIDES)) {
-  const target = policyCategories.find((p) => p.id === id)
-  if (target) Object.assign(target, patch)
-}
 // 覆盖后重新计算分类，避免首页统计与卡片分组不一致
 const CN_COUNT = policyCategories.filter((p) => p.tag === '国家政策').length
 const SCH_COUNT = policyCategories.filter((p) => p.tag === '校内政策').length
@@ -288,27 +275,50 @@ const SITE_JS = `(function () {
     var none = document.getElementById('noresult');
     var records = cards.map(function (c) { return JSON.parse(c.dataset.search); });
     var status = document.getElementById('search-status');
-    var SEARCH_ALIASES = ${JSON.stringify(SEARCH_ALIASES)};
+    var resultsHeading = document.getElementById('policy-results-heading');
+    var resultsIntro = document.getElementById('policy-results-intro');
+    var originalHeading = resultsHeading.textContent, originalIntro=resultsIntro.textContent;
+    groups.forEach(function(g,i){g.querySelectorAll('.card').forEach(function(c){c.dataset.groupIndex=i;});});
+    var SEARCH_INTENTS = ${JSON.stringify(SEARCH_INTENTS)};
     var searchPolicies = ${searchPolicies.toString()};
 
     function run() {
       var v = (q.value || '').trim();
-      var matches = new Set(v ? searchPolicies(records, v).map(function (p) { return p.id; }) : records.map(function (p) { return p.id; }));
+      var rankedItems = v ? searchPolicies(records, v, true) : records.map(function(p){return {policy:p,kind:null};});
+      var ranked = rankedItems.map(function(x){return x.policy.id;});
+      var kinds = new Map(rankedItems.map(function(x){return [x.policy.id,x.kind];}));
+      var matches = new Set(ranked);
+      var order = new Map(ranked.map(function(id,i){return [id,i];}));
+      var results = document.getElementById('results');
+      // Flatten the matched cards into one ranked results grid; restore the original groups on reset.
+      var rankedBox = document.getElementById('ranked-results');
+      if(v) {
+        cards.slice().sort(function(a,b){return (order.get(a.dataset.policyId)??999)-(order.get(b.dataset.policyId)??999);}).forEach(function(c){rankedBox.appendChild(c);});
+        rankedBox.hidden=false;
+      } else {
+        cards.forEach(function(c,i){groups[Number(c.dataset.groupIndex)].querySelector('.grid').appendChild(c);});
+        rankedBox.hidden=true;
+      }
       clear.hidden = !v;
       var shown = 0;
       cards.forEach(function (c, i) {
         var hit = matches.has(records[i].id);
+        var label = c.querySelector('.search-match-label');
+        label.hidden = !v || !hit;
+        label.textContent = kinds.get(records[i].id)==='direct'?'明确匹配':'相关入口';
         c.style.display = hit ? '' : 'none';
         if (hit) shown++;
       });
       groups.forEach(function (g) {
         var all = [].slice.call(g.querySelectorAll('.card'));
         var count = all.filter(function (c) { return c.style.display !== 'none'; }).length;
-        g.style.display = count ? '' : 'none';
-        g.querySelector('.group-count').textContent = v ? count + ' / ' + all.length + ' 项' : all.length + ' 项';
+        g.style.display = !v && count ? '' : 'none';
+        g.querySelector('.group-count').textContent = all.length + ' 项';
       });
       none.hidden = shown > 0;
-      status.textContent = v ? '找到 ' + shown + ' / ' + cards.length + ' 个资助项目' : '全部 ' + cards.length + ' 个资助项目';
+      resultsHeading.textContent = v ? '搜索结果（' + shown + ' 项）' : originalHeading;
+      resultsIntro.textContent = v ? '明确匹配优先，相关入口供参考；仅作政策导航，不判断个人资格。' : originalIntro;
+      status.textContent = v ? '找到 ' + shown + ' / ' + cards.length + ' 个资助项目（只作政策导航，不判断个人资格）' : '全部 ' + cards.length + ' 个资助项目';
       document.getElementById('search-jump').hidden = !v;
     }
 
@@ -818,10 +828,11 @@ ${footer(base)}
 // 与 514914cf 上线分支保持相同的中文引号及警示符号排版；不改变政策数据。
 const layout = (options) => renderLayout(options).replaceAll('「','“').replaceAll('」','”').replaceAll('⚠️','').replaceAll('全国100+所高校','全国 100+ 所高校')
 
-const card = (p, base) => `<a class="card" href="${base}policies/${p.id}.html" data-search="${esc(JSON.stringify({ id: p.id, title: p.title, subtitle: p.subtitle, tag: p.tag, source: p.source, description: p.description }))}">
+const card = (p, base) => `<a class="card" href="${base}policies/${p.id}.html" data-policy-id="${esc(p.id)}" data-search="${esc(JSON.stringify({ id: p.id, title: p.title, subtitle: p.subtitle, tag: p.tag, source: p.source, description: p.description }))}">
   ${iconSVG(p.icon)}
   <div>
     <h3>${esc(p.title)}</h3>
+    <span class="search-match-label" hidden></span>
     <p>${esc(p.subtitle)}</p>
 
   </div>
@@ -1433,7 +1444,7 @@ function renderIndex() {
       <a href="ima.html">${IMA_NAME}</a>
       <a href="center.html">资助工作全景</a>
     </div>
-    <p class="service-verified">政策整理：${policyCategories.length} 个项目 · 13 份依据 · 内容核对于 ${SITE.verifiedShort} · 建议 ${SITE.reviewBy}前复核</p>
+    <p class="service-verified">政策整理：${policyCategories.length} 个项目 · 13 份原列依据 · 原整理日期 ${SITE.verifiedShort} · 建议 ${SITE.reviewBy}前复核</p>
   </div>
 </header>
 
@@ -1441,15 +1452,16 @@ function renderIndex() {
 
 <section id="policies" class="alt">
   <div class="wrap">
-    <h2>按类别找到你要的项目</h2>
-    <p class="lede">国家政策 10 项，覆盖奖、助、贷、补、免。校内政策 10 项，按学年和学期评。社会捐资 1 项。不知道从哪看起，先读「家庭经济困难学生认定」，多数项目要它当前置。</p>
+    <h2 id="policy-results-heading">按类别找到你要的项目</h2>
+    <p class="lede" id="policy-results-intro">国家政策 10 项，覆盖奖、助、贷、补、免。校内政策 10 项，按学年和学期评。社会捐资 1 项。不知道从哪看起，先读「家庭经济困难学生认定」，多数项目要它当前置。</p>
 
 
 
     <div id="results">
+      <div id="ranked-results" class="grid" hidden></div>
       ${policySections}
     </div>
-    <div id="noresult" class="empty" hidden>没有找到相关项目，试试“国奖”“贷款”“勤工”或“临时困难”。</div>
+    <div id="noresult" class="empty" hidden>没有找到明确匹配的项目。试试“国奖”“贷款”“勤工”或“临时困难”；涉及个人资格、材料或特殊情况，请向辅导员或学校资助中心咨询。</div>
   </div>
 </section>
 
@@ -1624,7 +1636,7 @@ function renderPolicy(p, index) {
 <div class="wrap">
   <div class="print-head">
     <div class="ph-title">${esc(p.title)} · ${SITE.name}</div>
-    <div class="ph-meta">${SITE.url}/policies/${p.id}.html　·　内容核对于 ${SITE.verified}　·　打印时间 <span class="ph-date"></span></div>
+    <div class="ph-meta">${SITE.url}/policies/${p.id}.html　·　原整理日期 ${SITE.verified}；校级原文待核　·　打印时间 <span class="ph-date"></span></div>
   </div>
 
   <div class="page-head">
@@ -1643,7 +1655,8 @@ function renderPolicy(p, index) {
     <div class="meta">
       <span>${esc(p.tag)}</span>
       ${p.source ? `<span>依据 ${esc(p.source)}</span>` : ''}
-      <span class="fresh">内容核对于 ${SITE.verified}</span>
+      <span class="fresh">内容整理：${SITE.verified}；校级原文待核</span>
+${policyReview(p).upstreamSources.filter(src=>src.id!=='cqRecognition').map(src=>`<a href="${esc(src.url)}" target="_blank" rel="noopener noreferrer">${esc(src.document)}（${src.level.includes('说明')?'官方说明':'上位文件'}）</a>`).join('')}
 ${p.id === "difficulty-assessment" ? `<a href="https://jw.cq.gov.cn/zwgk/zfxxgkml/zcwj/qtwj/201912/t20191226_3088402_wap.html" target="_blank" rel="noopener noreferrer">查看重庆市认定办法原文</a>` : ""}
     </div>
   </div>

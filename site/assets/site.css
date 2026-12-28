@@ -1397,3 +1397,7 @@ h2 { letter-spacing: -0.035em; }
 .search-feedback a { color:var(--accent); text-decoration:underline; text-underline-offset:3px; font-size:14px; }
 .search-feedback a[hidden] { display:none; }
 @media(max-width:900px) { .pt-row.pt-head { display:grid; position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); } }
+#ranked-results[hidden] { display:none !important; }
+
+.search-match-label { display:inline-block; margin:0 0 3px; font-size:12px; color:var(--text-2); }
+.search-match-label[hidden] { display:none !important; }

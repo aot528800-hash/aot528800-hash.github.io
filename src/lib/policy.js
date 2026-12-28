@@ -3,26 +3,32 @@
  * 抽成纯函数，便于单元测试，也避免两个视图各写一份。
  */
 
-/** 搜索时把常用简称展开成正式名称 */
-export const SEARCH_ALIASES = {
-  突然困难: '临时困难补助',
-  突发困难: '临时困难补助',
-  家里困难: '家庭经济困难学生认定',
-  家庭困难: '家庭经济困难学生认定',
-  国奖: '国家奖学金',
-  国励: '国家励志奖学金',
-  励志: '国家励志奖学金',
-  助学金: '国家助学金',
-  贷款: '生源地信用助学贷款',
-  国开行: '生源地信用助学贷款',
-  当兵: '服兵役',
-  入伍: '服兵役',
-  退役: '退役',
-  勤工: '勤工助学',
-  减免: '学费减免',
-  绿色通道: '绿色通道',
-  认定: '家庭经济困难学生认定',
-}
+/** Deterministic phrases and evidence-backed topic IDs; not eligibility rules. */
+export const SEARCH_INTENTS = [
+  ['difficulty-assessment',['困难认定','家庭经济困难','家里困难','家庭困难','建档认定','困难等级','经济困难认定','认定']],
+  ['national-scholarship',['国奖','国家级奖学金']],
+  ['encouragement-scholarship',['国励','励志奖','励志']],
+  ['national-grant',['国助','国家助学金','助学金']],
+  ['zhumeng-scholarship',['筑梦奖','筑梦']],
+  ['student-loan',['生源地贷款','助学贷款','学贷','贷款','国开行','续贷','贷款回执','贷款毕业确认','还款']],
+  ['military-compensation',['入伍补偿','入伍代偿','服兵役补偿','学费补偿','贷款代偿','应征入伍','当兵','参军','入伍']],
+  ['military-tuition-waiver',['退役复学','退伍复学','退役学费','退伍学费','退役免学费']],
+  ['military-grant',['退役助学金','退伍助学金','退役士兵助学金','退役军人助学金','退役士兵','退伍士兵']],
+  ['green-channel',['绿色通道','先入学后缴费','新生缓缴','没钱报到','先报到','缓交学费','缓缴学费']],
+  ['grassroots-compensation',['基层就业','基层服务','基层补偿','乡镇就业']],
+  ['president-honor',['校长奖','校长荣誉','校长奖学金']],
+  ['comprehensive-scholarship',['综合奖','综合奖学金','学习综合']],
+  ['excellence-scholarship',['优胜奖','学习优胜','班级第一','第一名']],
+  ['progress-scholarship',['进步奖','学习进步','排名进步']],
+  ['exchange-scholarship',['交换生奖','交换生','交换学习']],
+  ['tuition-waiver',['学费减免','免学费','学费全免','减免学费','学费免除','学费减','减免']],
+  ['freshman-subsidy',['新生困难补助','新生补助','困难新生','新生困难']],
+  ['temporary-subsidy',['临时困难','突然困难','突发困难','突发变故','家里出事','家里突然出事','家里出变故','家里生病','家人生病','临时补助','应急补助']],
+  ['holiday-subsidy',['节假日慰问','寒暑假慰问','节日慰问','慰问金']],
+  ['work-study',['勤工','勤工俭学','校内兼职','校内岗位','做兼职','勤工助学岗位']],
+];
+/** Historical export retained for callers outside this module. */
+export const SEARCH_ALIASES = Object.fromEntries(SEARCH_INTENTS.flatMap(([id,terms])=>terms.map(t=>[t,id])));
 
 /** 正文里出现这些词时，可以跳到对应政策 */
 export const ALIAS_LINKS = {
@@ -78,35 +84,75 @@ export function segments(text, re) {
   return String(text || '').split(re)
 }
 
-/** 搜索：标题 / 副标题 / 标签 / 依据 / 简介 + 简称展开，标题命中优先 */
-export function searchPolicies(policies, rawQuery) {
-  const q = String(rawQuery || '').trim()
-  if (!q) return []
-
-  const lower = q.toLowerCase()
-  const expanded = Object.keys(SEARCH_ALIASES)
-    .filter((k) => q.includes(k))
-    .map((k) => SEARCH_ALIASES[k].toLowerCase())
-
-  const hits = []
-  const hit = (text) => text.includes(lower) || expanded.some((t) => text.includes(t))
-
-  for (const p of policies) {
-    const title = String(p.title || '').toLowerCase()
-    const meta = [p.subtitle, p.tag, p.source].filter(Boolean).join(' ').toLowerCase()
-    const body = String(p.description || '').toLowerCase()
-
-    // 标题命中排最前；其次副标题/标签/依据；最后才是简介里顺带提到
-    let score = 0
-    if (hit(title)) score = 3
-    else if (hit(meta)) score = 2
-    else if (hit(body)) score = 1
-
-    if (score) hits.push({ p, score })
+/** Longest non-overlapping explicit policy mentions first, then precise source/amount/text.
+ * No fuzzy guess from arbitrary single characters, no qualification decisions. */
+export function searchPolicies(policies, rawQuery, withEvidence = false) {
+  const norm = value => String(value ?? '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]/gu,'')
+  const raw=String(rawQuery ?? '').trim().slice(0,300)
+  const q=norm(raw)
+  if (!q || q.length<2) return []
+  const exact=policies.filter(p=>norm(p.title)===q)
+  if (exact.length) return withEvidence ? exact.map(policy=>({policy,kind:"direct"})) : exact
+  const terms=[]
+  for (const p of policies) terms.push({id:p.id,term:norm(p.title),score:120})
+  for (const [id,aliases] of SEARCH_INTENTS) for (const alias of aliases) {
+    if (policies.some(p=>p.id===id)) terms.push({id,term:norm(alias),score:90})
   }
-
-  hits.sort((a, b) => b.score - a.score)
-  return hits.map((h) => h.p)
+  // Broad ambiguous intents deliberately expose multiple relevant policies.
+  const broad=[
+    ['奖学金',['national-scholarship','encouragement-scholarship','president-honor','comprehensive-scholarship','excellence-scholarship','progress-scholarship','exchange-scholarship','zhumeng-scholarship']],
+    ['退役',['military-tuition-waiver','military-grant']], ['退伍',['military-tuition-waiver','military-grant']],
+    ['困难补助',['temporary-subsidy','freshman-subsidy']],
+    ['学费补偿',['military-compensation','grassroots-compensation']],
+    ['贷款代偿',['military-compensation','grassroots-compensation']],
+    ['学费交不起',['student-loan','green-channel']], ['交不起学费',['student-loan','green-channel']],
+    ['缴不起学费',['student-loan','green-channel']], ['学费缴不起',['student-loan','green-channel']],
+    ['没钱交学费',['student-loan','green-channel']],
+    ['新生学费交不起',['green-channel','student-loan']], ['新生交不起学费',['green-channel','student-loan']],
+    ['新生缴不起学费',['green-channel','student-loan']], ['报到交不起学费',['green-channel','student-loan']],
+    ['新生没钱交学费',['green-channel','student-loan']],
+  ]
+  for (const [term,ids] of broad) for (const id of ids) if(policies.some(p=>p.id===id)) terms.push({id,term:norm(term),score:80})
+  const found=[], negated=[]
+  for (const t of terms) {
+    if(t.term.length<2) continue
+    let start=q.indexOf(t.term)
+    while(start!==-1) {
+      const prefix=q.slice(Math.max(0,start-5),start);
+      if(/(?:不是|并非|非|不属于|没有)$/.test(prefix)) negated.push({start,end:start+t.term.length});
+      else found.push({...t,start,end:start+t.term.length});
+      start=q.indexOf(t.term,start+1)
+    }
+  }
+  found.sort((a,b)=>(b.term.length-a.term.length)||(b.score-a.score)||(a.start-b.start))
+  const selected=[]
+  for (const hit of found) {
+    if(negated.some(x=>hit.start>=x.start&&hit.end<=x.end)) continue
+    if(selected.some(x=>hit.start<x.end&&hit.end>x.start&&(x.start!==hit.start||x.end!==hit.end))) continue
+    if(!selected.some(x=>x.id===hit.id&&x.start===hit.start&&x.end===hit.end)) selected.push(hit)
+  }
+  const strong=new Map()
+  for(const h of selected) {
+    const prev=strong.get(h.id)
+    if(!prev||h.score>prev.score||h.score===prev.score&&h.start<prev.start) strong.set(h.id,h)
+  }
+  const scores=[]
+  // Generic question noise is removed only at boundaries; never synthesize a new policy fact.
+  const precise=q.replace(/^(请问|我想问|想问|我想知道|请教|老师|您好|你好)+/,'').replace(/(怎么办理|怎么申请|如何申请|怎么弄|怎么办|怎么查|是什么|有哪些|多少钱|多少|吗|啊|呢|呀|谢谢)+$/,'')
+  for (const p of policies) {
+    const h=strong.get(p.id)
+    if(h) { const contextBoost=p.id==='green-channel'&&/(新生|报到)/.test(q)&&/(交不起|缴不起|没钱交学费)/.test(q)?15:0; scores.push({p,score:h.score+contextBoost,position:h.start,kind:h.score>=90?"direct":"related"});continue }
+    // When explicit intents exist, do not promote unrelated body mentions.
+    if(strong.size) continue
+    if(precise.length<3) continue
+    const title=norm(p.title),meta=norm([p.subtitle,p.tag,p.source].filter(Boolean).join(' ')),body=norm(p.description)
+    let score=0
+    if(title.includes(precise)) score=70
+    else if(meta.includes(precise)) score=55
+    else if(precise.length>=4&&body.includes(precise)) score=40
+    if(score) scores.push({p,score,position:0,kind:"related"})
+  }
+  return scores.sort((a,b)=>b.score-a.score||a.position-b.position).map(x=>withEvidence?{policy:x.p,kind:x.kind}:x.p)
 }
 
 /**

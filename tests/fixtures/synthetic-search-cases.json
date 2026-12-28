@@ -1,0 +1,882 @@
+{
+  "notice": "全部为人工合成的匿名测试问题，非真实学生日志、非录取/资助资格判断；预期仅代表政策查找相关性。",
+  "cases": [
+    {
+      "kind": "common_or_alias",
+      "question": "请问国家奖学金怎么申请？",
+      "first": "national-scholarship",
+      "includes": [
+        "national-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "老师 国奖怎么弄",
+      "first": "national-scholarship",
+      "includes": [
+        "national-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "国家级奖学金多少钱",
+      "first": "national-scholarship",
+      "includes": [
+        "national-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "国励什么时候评",
+      "first": "encouragement-scholarship",
+      "includes": [
+        "encouragement-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "励志奖怎么办理",
+      "first": "encouragement-scholarship",
+      "includes": [
+        "encouragement-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "国家励志奖学金申请",
+      "first": "encouragement-scholarship",
+      "includes": [
+        "encouragement-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "请问国助怎样申请",
+      "first": "national-grant",
+      "includes": [
+        "national-grant"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "国家助学金怎么申请",
+      "first": "national-grant",
+      "includes": [
+        "national-grant"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "助学金什么时候发呀",
+      "first": "national-grant",
+      "includes": [
+        "national-grant"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "想问家庭经济困难认定",
+      "first": "difficulty-assessment",
+      "includes": [
+        "difficulty-assessment"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "我家里困难怎么弄",
+      "first": "difficulty-assessment",
+      "includes": [
+        "difficulty-assessment"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "困难等级认定",
+      "first": "difficulty-assessment",
+      "includes": [
+        "difficulty-assessment"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "家里突然困难怎么办",
+      "first": "temporary-subsidy",
+      "includes": [
+        "temporary-subsidy"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "家里出事了怎么办",
+      "first": "temporary-subsidy",
+      "includes": [
+        "temporary-subsidy"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "老师 我家突发变故",
+      "first": "temporary-subsidy",
+      "includes": [
+        "temporary-subsidy"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "临时补助怎么申请",
+      "first": "temporary-subsidy",
+      "includes": [
+        "temporary-subsidy"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "家人生病了要问",
+      "first": "temporary-subsidy",
+      "includes": [
+        "temporary-subsidy"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "想办生源地贷款",
+      "first": "student-loan",
+      "includes": [
+        "student-loan"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "国开行续贷",
+      "first": "student-loan",
+      "includes": [
+        "student-loan"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "学贷什么时候办",
+      "first": "student-loan",
+      "includes": [
+        "student-loan"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "贷款回执怎么弄",
+      "first": "student-loan",
+      "includes": [
+        "student-loan"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "贷款毕业确认",
+      "first": "student-loan",
+      "includes": [
+        "student-loan"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "入伍补偿如何申请",
+      "first": "military-compensation",
+      "includes": [
+        "military-compensation"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "我想当兵怎么补偿",
+      "first": "military-compensation",
+      "includes": [
+        "military-compensation"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "参军申请",
+      "first": "military-compensation",
+      "includes": [
+        "military-compensation"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "退役复学学费减免怎么办",
+      "first": "military-tuition-waiver",
+      "includes": [
+        "military-tuition-waiver"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "退伍复学怎么弄",
+      "first": "military-tuition-waiver",
+      "includes": [
+        "military-tuition-waiver"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "退伍学费如何处理",
+      "first": "military-tuition-waiver",
+      "includes": [
+        "military-tuition-waiver"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "退役士兵助学金怎么办",
+      "first": "military-grant",
+      "includes": [
+        "military-grant"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "退伍助学金如何申请",
+      "first": "military-grant",
+      "includes": [
+        "military-grant"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "退役军人助学金",
+      "first": "military-grant",
+      "includes": [
+        "military-grant"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "新生绿色通道怎么走",
+      "first": "green-channel",
+      "includes": [
+        "green-channel"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "新生没钱报到怎么办",
+      "first": "green-channel",
+      "includes": [
+        "green-channel"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "能先入学后缴费吗",
+      "first": "green-channel",
+      "includes": [
+        "green-channel"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "新生缓缴学费",
+      "first": "green-channel",
+      "includes": [
+        "green-channel"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "毕业去基层就业怎么办",
+      "first": "grassroots-compensation",
+      "includes": [
+        "grassroots-compensation"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "乡镇就业补偿",
+      "first": "grassroots-compensation",
+      "includes": [
+        "grassroots-compensation"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "基层服务补偿",
+      "first": "grassroots-compensation",
+      "includes": [
+        "grassroots-compensation"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "校长奖什么时候评",
+      "first": "president-honor",
+      "includes": [
+        "president-honor"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "校长荣誉怎么申请",
+      "first": "president-honor",
+      "includes": [
+        "president-honor"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "综合奖学金怎么拿",
+      "first": "comprehensive-scholarship",
+      "includes": [
+        "comprehensive-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "学习综合评选",
+      "first": "comprehensive-scholarship",
+      "includes": [
+        "comprehensive-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "学习优胜奖学金",
+      "first": "excellence-scholarship",
+      "includes": [
+        "excellence-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "班级第一有什么奖",
+      "first": "excellence-scholarship",
+      "includes": [
+        "excellence-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "排名进步是什么奖",
+      "first": "progress-scholarship",
+      "includes": [
+        "progress-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "进步奖怎么申请",
+      "first": "progress-scholarship",
+      "includes": [
+        "progress-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "交换生奖怎么申请",
+      "first": "exchange-scholarship",
+      "includes": [
+        "exchange-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "交换学习有奖吗",
+      "first": "exchange-scholarship",
+      "includes": [
+        "exchange-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "学费减免怎么申请",
+      "first": "tuition-waiver",
+      "includes": [
+        "tuition-waiver"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "能不能免学费",
+      "first": "tuition-waiver",
+      "includes": [
+        "tuition-waiver"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "减免学费怎么查",
+      "first": "tuition-waiver",
+      "includes": [
+        "tuition-waiver"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "新生困难补助怎么办",
+      "first": "freshman-subsidy",
+      "includes": [
+        "freshman-subsidy"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "困难新生怎么申请",
+      "first": "freshman-subsidy",
+      "includes": [
+        "freshman-subsidy"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "寒暑假慰问怎么申请",
+      "first": "holiday-subsidy",
+      "includes": [
+        "holiday-subsidy"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "节日慰问金",
+      "first": "holiday-subsidy",
+      "includes": [
+        "holiday-subsidy"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "勤工俭学怎么报名",
+      "first": "work-study",
+      "includes": [
+        "work-study"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "校内兼职有哪些",
+      "first": "work-study",
+      "includes": [
+        "work-study"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "筑梦奖怎么申请",
+      "first": "zhumeng-scholarship",
+      "includes": [
+        "zhumeng-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "common_or_alias",
+      "question": "筑梦奖学金",
+      "first": "zhumeng-scholarship",
+      "includes": [
+        "zhumeng-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "ambiguity",
+      "question": "退伍怎么办",
+      "first": null,
+      "includes": [
+        "military-tuition-waiver",
+        "military-grant"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "ambiguity",
+      "question": "奖学金有哪些",
+      "first": null,
+      "includes": [
+        "national-scholarship",
+        "comprehensive-scholarship",
+        "progress-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "ambiguity",
+      "question": "困难补助有哪些",
+      "first": null,
+      "includes": [
+        "temporary-subsidy",
+        "freshman-subsidy"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "multi_intent",
+      "question": "国奖和贷款怎么申请",
+      "first": null,
+      "includes": [
+        "national-scholarship",
+        "student-loan"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "multi_intent",
+      "question": "家里突然困难，还想办学贷",
+      "first": null,
+      "includes": [
+        "temporary-subsidy",
+        "student-loan"
+      ],
+      "excludes": [
+        "difficulty-assessment"
+      ],
+      "empty": false
+    },
+    {
+      "kind": "multi_intent",
+      "question": "勤工兼职和学费减免",
+      "first": null,
+      "includes": [
+        "work-study",
+        "tuition-waiver"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "multi_intent",
+      "question": "国励、国助、国奖分别怎么评",
+      "first": null,
+      "includes": [
+        "encouragement-scholarship",
+        "national-grant",
+        "national-scholarship"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "multi_intent",
+      "question": "退役士兵助学金和退役复学学费减免",
+      "first": null,
+      "includes": [
+        "military-grant",
+        "military-tuition-waiver"
+      ],
+      "excludes": [
+        "national-grant"
+      ],
+      "empty": false
+    },
+    {
+      "kind": "none",
+      "question": "量子引力",
+      "first": null,
+      "includes": [],
+      "excludes": [],
+      "empty": true
+    },
+    {
+      "kind": "none",
+      "question": "食堂菜单",
+      "first": null,
+      "includes": [],
+      "excludes": [],
+      "empty": true
+    },
+    {
+      "kind": "none",
+      "question": "我是谁",
+      "first": null,
+      "includes": [],
+      "excludes": [],
+      "empty": true
+    },
+    {
+      "kind": "none",
+      "question": "你好",
+      "first": null,
+      "includes": [],
+      "excludes": [],
+      "empty": true
+    },
+    {
+      "kind": "none",
+      "question": "怎么办",
+      "first": null,
+      "includes": [],
+      "excludes": [],
+      "empty": true
+    },
+    {
+      "kind": "none",
+      "question": "钱",
+      "first": null,
+      "includes": [],
+      "excludes": [],
+      "empty": true
+    },
+    {
+      "kind": "none",
+      "question": "申请",
+      "first": null,
+      "includes": [],
+      "excludes": [],
+      "empty": true
+    },
+    {
+      "kind": "none",
+      "question": "请问老师有哪些",
+      "first": null,
+      "includes": [],
+      "excludes": [],
+      "empty": true
+    },
+    {
+      "kind": "none",
+      "question": "想买电脑",
+      "first": null,
+      "includes": [],
+      "excludes": [],
+      "empty": true
+    },
+    {
+      "kind": "none",
+      "question": "学校天气",
+      "first": null,
+      "includes": [],
+      "excludes": [],
+      "empty": true
+    },
+    {
+      "kind": "none",
+      "question": "123456789",
+      "first": null,
+      "includes": [],
+      "excludes": [],
+      "empty": true
+    },
+    {
+      "kind": "none",
+      "question": "  ",
+      "first": null,
+      "includes": [],
+      "excludes": [],
+      "empty": true
+    },
+    {
+      "kind": "none",
+      "question": "🧪",
+      "first": null,
+      "includes": [],
+      "excludes": [],
+      "empty": true
+    },
+    {
+      "kind": "user_examples_synthetic",
+      "question": "家里突然出事",
+      "first": "temporary-subsidy",
+      "includes": [
+        "temporary-subsidy"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "user_examples_synthetic",
+      "question": "学费交不起",
+      "first": "student-loan",
+      "includes": [
+        "student-loan",
+        "green-channel"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "user_examples_synthetic",
+      "question": "交不起学费",
+      "first": "student-loan",
+      "includes": [
+        "student-loan",
+        "green-channel"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "user_examples_synthetic",
+      "question": "缴不起学费",
+      "first": "student-loan",
+      "includes": [
+        "student-loan",
+        "green-channel"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "user_examples_synthetic",
+      "question": "新生学费交不起",
+      "first": "green-channel",
+      "includes": [
+        "student-loan",
+        "green-channel"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "user_examples_synthetic",
+      "question": "新生没钱交学费",
+      "first": "green-channel",
+      "includes": [
+        "student-loan",
+        "green-channel"
+      ],
+      "excludes": [],
+      "empty": false
+    },
+    {
+      "kind": "user_examples_synthetic",
+      "question": "我不是退役士兵能申请国助吗",
+      "first": "national-grant",
+      "includes": [
+        "national-grant"
+      ],
+      "excludes": [
+        "military-grant"
+      ],
+      "empty": false
+    },
+    {
+      "kind": "user_examples_synthetic",
+      "question": "非退役士兵能申请国家助学金吗",
+      "first": "national-grant",
+      "includes": [
+        "national-grant"
+      ],
+      "excludes": [
+        "military-grant"
+      ],
+      "empty": false
+    }
+  ]
+}

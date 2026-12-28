@@ -342,4 +342,39 @@
     }, { rootMargin: '0px 0px -8% 0px' });
     targets.forEach(function (t) { io.observe(t); });
   }
+
+  /* 访问计数（Vercount，不蒜子兼容替代）兜底：接口失败不重试会一直显示“—”。
+     4 秒内没填上就重拉一次（防缓存随机参数），最多 2 次。失败只改提示，不影响其它功能。 */
+  var pv = document.getElementById('busuanzi_value_site_pv');
+  if (pv) {
+    var VC_SRC = 'https://events.vercount.one/js';
+    var STEP = 250, WAIT = 4000, MAX_TRIES = 2;
+    function bzDone() {
+      if (pv.getAttribute('data-done')) return true;
+      var t = String(pv.textContent).trim();
+      if (!/^[\d,.]+(万)?$/.test(t)) return false;
+      pv.setAttribute('data-done', '1');
+      return true;
+    }
+    function bzAttempt(i) {
+      var waited = 0;
+      var timer = setInterval(function () {
+        if (bzDone()) { clearInterval(timer); return; }
+        waited += STEP;
+        if (waited < WAIT) return;
+        clearInterval(timer);
+        if (i >= MAX_TRIES) {
+          var box = document.getElementById('busuanzi_container_site_pv');
+          if (box) box.title = '计数服务暂时没有响应，刷新页面可再试';
+          return;
+        }
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = VC_SRC + '?r=' + Math.floor(Math.random() * 1000000000);
+        document.head.appendChild(s);
+        bzAttempt(i + 1);
+      }, STEP);
+    }
+    bzAttempt(0);
+  }
 })();

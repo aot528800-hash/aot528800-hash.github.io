@@ -536,6 +536,41 @@ const SITE_JS = `(function () {
     }, { rootMargin: '0px 0px -8% 0px' });
     targets.forEach(function (t) { io.observe(t); });
   }
+
+  /* 访问计数（Vercount，不蒜子兼容替代）兜底：接口失败不重试会一直显示“—”。
+     4 秒内没填上就重拉一次（防缓存随机参数），最多 2 次。失败只改提示，不影响其它功能。 */
+  var pv = document.getElementById('busuanzi_value_site_pv');
+  if (pv) {
+    var VC_SRC = 'https://events.vercount.one/js';
+    var STEP = 250, WAIT = 4000, MAX_TRIES = 2;
+    function bzDone() {
+      if (pv.getAttribute('data-done')) return true;
+      var t = String(pv.textContent).trim();
+      if (!/^[\\d,.]+(万)?$/.test(t)) return false;
+      pv.setAttribute('data-done', '1');
+      return true;
+    }
+    function bzAttempt(i) {
+      var waited = 0;
+      var timer = setInterval(function () {
+        if (bzDone()) { clearInterval(timer); return; }
+        waited += STEP;
+        if (waited < WAIT) return;
+        clearInterval(timer);
+        if (i >= MAX_TRIES) {
+          var box = document.getElementById('busuanzi_container_site_pv');
+          if (box) box.title = '计数服务暂时没有响应，刷新页面可再试';
+          return;
+        }
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = VC_SRC + '?r=' + Math.floor(Math.random() * 1000000000);
+        document.head.appendChild(s);
+        bzAttempt(i + 1);
+      }, STEP);
+    }
+    bzAttempt(0);
+  }
 })();`
 
 /* ------------------------------------------------------------------ 组件 */
@@ -610,6 +645,7 @@ const footer = (base) => {
     <div>非重庆工程职业技术大学官方产品，内容仅供参考，具体政策以学校资助管理中心当年通知为准。本站内容仅对应本校执行口径，不适用于其他高校。</div>
     <div class="footer-legal">政策原文版权归原发布单位所有，本站仅作结构化整理；本站整理内容采用 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh" target="_blank" rel="noopener">CC BY-NC 4.0</a> 许可，源码与工具保留所有权利。© 2026 周泽维 · <a href="https://github.com/aot528800-hash/aot528800-hash.github.io/blob/master/LICENSE" target="_blank" rel="noopener">使用条款</a></div>
     <div>数据更新：${SITE.updated} · 21 个资助项目 · 13 份政策依据</div>
+    <div class="foot-busuanzi" id="busuanzi_container_site_pv" title="访问计数由 Vercount 提供，只记总数不记个人信息">本站累计访问 <span id="busuanzi_value_site_pv">—</span> 次 · <span id="busuanzi_value_site_uv">—</span> 位访客</div>
   </div>
 </footer>`
 }
@@ -673,7 +709,7 @@ const CHANNELS = [
   {
     href: 'privacy.html',
     title: '隐私政策',
-    desc: '本站不收集任何个人信息，无 Cookie、无统计、无广告',
+    desc: '本站不收集任何个人信息，无广告；页脚计数只记总数',
     icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v6c0 4 3 7 7 8 4-1 7-4 7-8V6z"/><path d="M9.5 11.5a2.5 2.5 0 0 1 5 0c0 2-2.5 2.7-2.5 2.7S9.5 13.5 9.5 11.5z"/><path d="M12 16.4v.1"/></svg>',
   },
 ]
@@ -775,7 +811,7 @@ const renderLayout = ({ title, description, path = '', base = '', active, home =
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' https://events.vercount.one; font-src 'self' data:; connect-src https://events.vercount.one; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
@@ -822,6 +858,7 @@ ${footer(base)}
   <button type="button" data-jump="bottom" aria-label="跳到页面底部" title="跳到页面底部">↓</button>
 </div>
 <script src="${base}assets/site.js" defer></script>
+<script async src="https://events.vercount.one/js"></script>
 </body>
 </html>`
 
@@ -1965,7 +2002,9 @@ function renderCenter() {
 }
 
 function renderPrivacy() {
-  const md = `本站页面本身不设置账号、个人信息提交表单、Cookie、统计或广告服务。所有页面均为静态文件，由 GitHub Pages 托管；托管及网络传输所涉及的访问日志等数据以对应服务商的隐私政策为准。
+  const md = `本站页面本身不设置账号、个人信息提交表单或广告服务。所有页面均为静态文件，由 GitHub Pages 托管；托管及网络传输所涉及的访问日志等数据以对应服务商的隐私政策为准。
+
+**关于访问计数**：页脚显示的“本站累计访问”由第三方计数服务 Vercount（events.vercount.one，开源计数项目）提供，只统计访问次数与访客总数；为区分访客总数，它会在本站域名下设置一个值为 1 的功能性 Cookie，不读取、不存储任何个人身份信息；该服务本身的隐私政策以其官网为准。除此之外，本站不接入任何其他统计、推送、广告或追踪服务。
 
 开发者：周泽维（个人开发者，非学校官方）
 
@@ -1975,18 +2014,18 @@ function renderPrivacy() {
 
 - 不收集、不上传、不存储任何个人信息
 - 无账号、无登录、无支付、无广告、无内购
-- 不使用 Cookie 与任何追踪技术
-- 不接入第三方统计、推送、广告或崩溃上报 SDK
+- 除页脚 Vercount 计数为区分访客总数而设的一个第一方功能性 Cookie（值为 1，不含任何身份信息）外，不使用其他 Cookie 与追踪技术
+- 除页脚 Vercount 计数（只记总数）外，不接入第三方统计、推送、广告或崩溃上报 SDK
 - 安卓应用不申请相机、麦克风、通讯录、位置、短信、存储等敏感权限
 
-生效日期：2026 年 10 月 24 日`
+生效日期：2026 年 12 月 28 日`
 
   const body = `
 <div class="wrap" style="padding:48px 0 96px;max-width:760px">
   <h1>隐私政策</h1>
   <div class="prose" style="margin-top:24px">${marked.parse(md)}</div>
 </div>`
-  return layout({ title: `隐私政策 · ${SITE.name}`, description: '本站不收集任何个人信息，无 Cookie、无统计、无广告。', path: 'privacy.html', body })
+  return layout({ title: `隐私政策 · ${SITE.name}`, description: '本站不收集个人信息，无广告；页脚访问计数由 Vercount 提供，只记总数。', path: 'privacy.html', body })
 }
 
 function render404() {

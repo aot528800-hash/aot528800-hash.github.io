@@ -1401,3 +1401,6 @@ h2 { letter-spacing: -0.035em; }
 
 .search-match-label { display:inline-block; margin:0 0 3px; font-size:12px; color:var(--text-2); }
 .search-match-label[hidden] { display:none !important; }
+
+/* 访问计数（不蒜子）：页脚低调一行 */
+footer .foot-busuanzi { color: var(--text-3); }

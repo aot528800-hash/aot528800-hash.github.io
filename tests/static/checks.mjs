@@ -141,7 +141,8 @@ distCheck('无运行时外发请求（无 XHR / WebSocket / sendBeacon）', () =
 distCheck('外部域名仅剩文档/错误提示', () => {
   const urls = [...all.matchAll(/https?:\/\/[a-z0-9.\-]+/gi)].map((m) => m[0].toLowerCase())
   const domains = [...new Set(urls.map((u) => u.replace(/^https?:\/\//, '')))]
-  const allowed = /^(www\.)?(w3\.org|github\.com|vuejs\.org|localhost|127\.0\.0\.1)$/
+  // events.vercount.one：2026-12-28 站长拍板接入的页脚访问计数（唯一授权例外；原不蒜子 busuanzi.ibruce.info 自 2024 年起长期 502，已切换到社区兼容实现 Vercount，DOM 标签 busuanzi_value_* 保持不变）
+  const allowed = /^(www\.)?(w3\.org|github\.com|vuejs\.org|localhost|127\.0\.0\.1|events\.vercount\.one)$/
   const bad = domains.filter((d) => !allowed.test(d))
   assert(bad.length === 0, `未授权域名: ${bad.join(', ')}`)
   return domains.join(', ')

@@ -88,7 +88,7 @@
       <a href="ima.html">大学生资助数据库</a>
       <a href="center.html">资助工作全景</a>
     </div>
-    <p class="service-verified">政策整理：21 个项目 · 13 份依据 · 内容核对于 2026-10-24 · 建议 2027 年 9 月前复核</p>
+    <p class="service-verified">政策整理：21 个项目 · 13 份原列依据 · 原整理日期 2026-10-24 · 建议 2027 年 9 月前复核</p>
   </div>
 </header>
 
@@ -96,82 +96,93 @@
 
 <section id="policies" class="alt">
   <div class="wrap">
-    <h2>按类别找到你要的项目</h2>
-    <p class="lede">国家政策 10 项，覆盖奖、助、贷、补、免。校内政策 10 项，按学年和学期评。社会捐资 1 项。不知道从哪看起，先读“家庭经济困难学生认定”，多数项目要它当前置。</p>
+    <h2 id="policy-results-heading">按类别找到你要的项目</h2>
+    <p class="lede" id="policy-results-intro">国家政策 10 项，覆盖奖、助、贷、补、免。校内政策 10 项，按学年和学期评。社会捐资 1 项。不知道从哪看起，先读“家庭经济困难学生认定”，多数项目要它当前置。</p>
 
 
 
     <div id="results">
+      <div id="ranked-results" class="grid" hidden></div>
       <div class="group-block">
       <h3 class="group-title">国家政策 <span class="group-count">10 项</span></h3>
       <p style="color:var(--text-2);font-size:14.5px;margin:0 0 20px">中央与地方财政出资，覆盖奖、助、贷、补、免</p>
-      <div class="grid"><a class="card" href="policies/difficulty-assessment.html" data-search="{&quot;id&quot;:&quot;difficulty-assessment&quot;,&quot;title&quot;:&quot;家庭经济困难学生认定&quot;,&quot;subtitle&quot;:&quot;困难类资助的重要前置条件&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;渝工程职院发〔2019〕60号&quot;,&quot;description&quot;:&quot;家庭经济困难学生认定是申请国家助学金、国家励志奖学金、学费减免、困难补助等资助项目的基础前提。&quot;}">
+      <div class="grid"><a class="card" href="policies/difficulty-assessment.html" data-policy-id="difficulty-assessment" data-search="{&quot;id&quot;:&quot;difficulty-assessment&quot;,&quot;title&quot;:&quot;家庭经济困难学生认定&quot;,&quot;subtitle&quot;:&quot;困难类资助的重要前置条件&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;渝工程职院发〔2019〕60号&quot;,&quot;description&quot;:&quot;家庭经济困难学生认定是申请国家助学金、国家励志奖学金、学费减免、困难补助等资助项目的基础前提。&quot;}">
   
   <div>
     <h3>家庭经济困难学生认定</h3>
+    <span class="search-match-label" hidden></span>
     <p>困难类资助的重要前置条件</p>
 
   </div>
-</a><a class="card" href="policies/national-scholarship.html" data-search="{&quot;id&quot;:&quot;national-scholarship&quot;,&quot;title&quot;:&quot;国家奖学金&quot;,&quot;subtitle&quot;:&quot;10000元/年 · 全国12万名&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;渝工程职院学〔2023〕9号&quot;,&quot;description&quot;:&quot;中央政府出资，高校最高荣誉奖学金。2024年起金额从8000提至10000元/年。名额由上级下达、每年不同，具体以当年学校通知为准。&quot;}">
+</a><a class="card" href="policies/national-scholarship.html" data-policy-id="national-scholarship" data-search="{&quot;id&quot;:&quot;national-scholarship&quot;,&quot;title&quot;:&quot;国家奖学金&quot;,&quot;subtitle&quot;:&quot;10000元/年 · 全国12万名&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;渝工程职院学〔2023〕9号&quot;,&quot;description&quot;:&quot;中央政府出资，高校最高荣誉奖学金。2024年起金额从8000提至10000元/年。名额由上级下达、每年不同，具体以当年学校通知为准。&quot;}">
   
   <div>
     <h3>国家奖学金</h3>
+    <span class="search-match-label" hidden></span>
     <p>10000元/年 · 全国12万名</p>
 
   </div>
-</a><a class="card" href="policies/encouragement-scholarship.html" data-search="{&quot;id&quot;:&quot;encouragement-scholarship&quot;,&quot;title&quot;:&quot;国家励志奖学金&quot;,&quot;subtitle&quot;:&quot;6000元/年 · 品学兼优且家庭困难&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;渝工程职院学〔2023〕9号&quot;,&quot;description&quot;:&quot;中央和地方政府共同出资，奖励资助品学兼优的家庭经济困难学生。2024年起从5000提至6000元/年。&quot;}">
+</a><a class="card" href="policies/encouragement-scholarship.html" data-policy-id="encouragement-scholarship" data-search="{&quot;id&quot;:&quot;encouragement-scholarship&quot;,&quot;title&quot;:&quot;国家励志奖学金&quot;,&quot;subtitle&quot;:&quot;6000元/年 · 品学兼优且家庭困难&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;渝工程职院学〔2023〕9号&quot;,&quot;description&quot;:&quot;中央和地方政府共同出资，奖励资助品学兼优的家庭经济困难学生。2024年起从5000提至6000元/年。&quot;}">
   
   <div>
     <h3>国家励志奖学金</h3>
+    <span class="search-match-label" hidden></span>
     <p>6000元/年 · 品学兼优且家庭困难</p>
 
   </div>
-</a><a class="card" href="policies/national-grant.html" data-search="{&quot;id&quot;:&quot;national-grant&quot;,&quot;title&quot;:&quot;国家助学金&quot;,&quot;subtitle&quot;:&quot;重庆分三档 4900/3700/2900 元/年&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;渝工程职院学〔2023〕9号&quot;,&quot;description&quot;:&quot;覆盖面最广的资助项目。重庆市2024年秋季起：一等4900元、二等3700元、三等2900元/年。按月发放，一学年按 10 个月计发。&quot;}">
+</a><a class="card" href="policies/national-grant.html" data-policy-id="national-grant" data-search="{&quot;id&quot;:&quot;national-grant&quot;,&quot;title&quot;:&quot;国家助学金&quot;,&quot;subtitle&quot;:&quot;重庆分三档 4900/3700/2900 元/年&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;渝工程职院学〔2023〕9号&quot;,&quot;description&quot;:&quot;覆盖面最广的资助项目。重庆市2024年秋季起：一等4900元、二等3700元、三等2900元/年。按月发放，一学年按 10 个月计发。&quot;}">
   
   <div>
     <h3>国家助学金</h3>
+    <span class="search-match-label" hidden></span>
     <p>重庆分三档 4900/3700/2900 元/年</p>
 
   </div>
-</a><a class="card" href="policies/student-loan.html" data-search="{&quot;id&quot;:&quot;student-loan&quot;,&quot;title&quot;:&quot;生源地信用助学贷款&quot;,&quot;subtitle&quot;:&quot;最多20000元/年 · 在校期间财政贴息&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;校园地国家助学贷款及生源地信用助学贷款实施办法（2021年9月施行）&quot;,&quot;description&quot;:&quot;在户籍所在县（市、区）办理，国开行等金融机构发放。在校期间全额财政贴息，毕业后5年还本宽限期。学校无校内贷款。&quot;}">
+</a><a class="card" href="policies/student-loan.html" data-policy-id="student-loan" data-search="{&quot;id&quot;:&quot;student-loan&quot;,&quot;title&quot;:&quot;生源地信用助学贷款&quot;,&quot;subtitle&quot;:&quot;最多20000元/年 · 在校期间财政贴息&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;校园地国家助学贷款及生源地信用助学贷款实施办法（2021年9月施行）&quot;,&quot;description&quot;:&quot;在户籍所在县（市、区）办理，国开行等金融机构发放。在校期间全额财政贴息，毕业后5年还本宽限期。学校无校内贷款。&quot;}">
   
   <div>
     <h3>生源地信用助学贷款</h3>
+    <span class="search-match-label" hidden></span>
     <p>最多20000元/年 · 在校期间财政贴息</p>
 
   </div>
-</a><a class="card" href="policies/military-compensation.html" data-search="{&quot;id&quot;:&quot;military-compensation&quot;,&quot;title&quot;:&quot;服兵役学费补偿/贷款代偿&quot;,&quot;subtitle&quot;:&quot;入伍时申请 · 每学年最多20000元&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;财教〔2024〕188号&quot;,&quot;description&quot;:&quot;应征入伍服义务兵役或直招士官的学生，国家对其在校期间的学费进行补偿，或对其国家助学贷款进行代偿。&quot;}">
+</a><a class="card" href="policies/military-compensation.html" data-policy-id="military-compensation" data-search="{&quot;id&quot;:&quot;military-compensation&quot;,&quot;title&quot;:&quot;服兵役学费补偿/贷款代偿&quot;,&quot;subtitle&quot;:&quot;入伍时申请 · 每学年最多20000元&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;财教〔2024〕188号&quot;,&quot;description&quot;:&quot;应征入伍服义务兵役或直招士官的学生，国家对其在校期间的学费进行补偿，或对其国家助学贷款进行代偿。&quot;}">
   
   <div>
     <h3>服兵役学费补偿/贷款代偿</h3>
+    <span class="search-match-label" hidden></span>
     <p>入伍时申请 · 每学年最多20000元</p>
 
   </div>
-</a><a class="card" href="policies/military-tuition-waiver.html" data-search="{&quot;id&quot;:&quot;military-tuition-waiver&quot;,&quot;title&quot;:&quot;退役复学学费减免&quot;,&quot;subtitle&quot;:&quot;退役后回校 · 逐年减免 · 每学年最多20000元&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;财教〔2024〕188号&quot;,&quot;description&quot;:&quot;退役后自愿回校复学或通过高考/高职分类考试入学的学生，国家逐年减免在校期间学费。本专科生每学年最多 20000 元。与学费补偿不同，这是退役后才申请的。&quot;}">
+</a><a class="card" href="policies/military-tuition-waiver.html" data-policy-id="military-tuition-waiver" data-search="{&quot;id&quot;:&quot;military-tuition-waiver&quot;,&quot;title&quot;:&quot;退役复学学费减免&quot;,&quot;subtitle&quot;:&quot;退役后回校 · 逐年减免 · 每学年最多20000元&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;财教〔2024〕188号&quot;,&quot;description&quot;:&quot;退役后自愿回校复学或通过高考/高职分类考试入学的学生，国家逐年减免在校期间学费。本专科生每学年最多 20000 元。与学费补偿不同，这是退役后才申请的。&quot;}">
   
   <div>
     <h3>退役复学学费减免</h3>
+    <span class="search-match-label" hidden></span>
     <p>退役后回校 · 逐年减免 · 每学年最多20000元</p>
 
   </div>
-</a><a class="card" href="policies/military-grant.html" data-search="{&quot;id&quot;:&quot;military-grant&quot;,&quot;title&quot;:&quot;退役士兵国家助学金&quot;,&quot;subtitle&quot;:&quot;3700元/年 · 所有在校退役士兵均可享受&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;渝财教〔2024〕172号&quot;,&quot;description&quot;:&quot;全日制在校退役士兵学生全部享受国家助学金。2024年秋季起从3300提至3700元/年。按月发放，一学年 10 个月，每月 370 元。与普通国家助学金不冲突。&quot;}">
+</a><a class="card" href="policies/military-grant.html" data-policy-id="military-grant" data-search="{&quot;id&quot;:&quot;military-grant&quot;,&quot;title&quot;:&quot;退役士兵国家助学金&quot;,&quot;subtitle&quot;:&quot;3700元/年 · 所有在校退役士兵均可享受&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;渝财教〔2024〕172号&quot;,&quot;description&quot;:&quot;全日制在校退役士兵学生全部享受国家助学金。2024年秋季起从3300提至3700元/年。按月发放，一学年 10 个月，每月 370 元。与普通国家助学金不冲突。&quot;}">
   
   <div>
     <h3>退役士兵国家助学金</h3>
+    <span class="search-match-label" hidden></span>
     <p>3700元/年 · 所有在校退役士兵均可享受</p>
 
   </div>
-</a><a class="card" href="policies/green-channel.html" data-search="{&quot;id&quot;:&quot;green-channel&quot;,&quot;title&quot;:&quot;绿色通道&quot;,&quot;subtitle&quot;:&quot;先入学后缴费 · 仅限新生&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;教育部保障性制度，学校配套实施&quot;,&quot;description&quot;:&quot;家庭经济困难新生凭相关证明先办入学手续，暂缓缴纳学费和住宿费，入学后再根据情况采取资助措施。报到当天现场办理。&quot;}">
+</a><a class="card" href="policies/green-channel.html" data-policy-id="green-channel" data-search="{&quot;id&quot;:&quot;green-channel&quot;,&quot;title&quot;:&quot;绿色通道&quot;,&quot;subtitle&quot;:&quot;先入学后缴费 · 仅限新生&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;教育部保障性制度，学校配套实施&quot;,&quot;description&quot;:&quot;家庭经济困难新生凭相关证明先办入学手续，暂缓缴纳学费和住宿费，入学后再根据情况采取资助措施。报到当天现场办理。&quot;}">
   
   <div>
     <h3>绿色通道</h3>
+    <span class="search-match-label" hidden></span>
     <p>先入学后缴费 · 仅限新生</p>
 
   </div>
-</a><a class="card" href="policies/grassroots-compensation.html" data-search="{&quot;id&quot;:&quot;grassroots-compensation&quot;,&quot;title&quot;:&quot;基层就业学费补偿贷款代偿&quot;,&quot;subtitle&quot;:&quot;重庆基层服务满3年&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;渝财规〔2022〕6号&quot;,&quot;description&quot;:&quot;重庆户籍市属高校困难毕业生到原扶贫重点区县基层单位就业，服务满3年可获得学费补偿和国家助学贷款代偿。本专科生每学年最多 12000 元（重庆市级标准）。&quot;}">
+</a><a class="card" href="policies/grassroots-compensation.html" data-policy-id="grassroots-compensation" data-search="{&quot;id&quot;:&quot;grassroots-compensation&quot;,&quot;title&quot;:&quot;基层就业学费补偿贷款代偿&quot;,&quot;subtitle&quot;:&quot;重庆基层服务满3年&quot;,&quot;tag&quot;:&quot;国家政策&quot;,&quot;source&quot;:&quot;渝财规〔2022〕6号&quot;,&quot;description&quot;:&quot;重庆户籍市属高校困难毕业生到原扶贫重点区县基层单位就业，服务满3年可获得学费补偿和国家助学贷款代偿。本专科生每学年最多 12000 元（重庆市级标准）。&quot;}">
   
   <div>
     <h3>基层就业学费补偿贷款代偿</h3>
+    <span class="search-match-label" hidden></span>
     <p>重庆基层服务满3年</p>
 
   </div>
@@ -179,73 +190,83 @@
     </div><div class="group-block">
       <h3 class="group-title">校内政策 <span class="group-count">10 项</span></h3>
       <p style="color:var(--text-2);font-size:14.5px;margin:0 0 20px">学校自筹资金设立，按学年与学期评定。其中学习单项奖学金包含学习优胜、学习进步、交换生专项三项，已分别列出。</p>
-      <div class="grid"><a class="card" href="policies/president-honor.html" data-search="{&quot;id&quot;:&quot;president-honor&quot;,&quot;title&quot;:&quot;校长荣誉奖学金&quot;,&quot;subtitle&quot;:&quot;个人 1 万 · 团队 1.5–2 万&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;渝工程职院发〔2019〕54号&quot;,&quot;description&quot;:&quot;校内最高荣誉奖学金。优中选优、宁缺毋滥，不设名额限制。每年3月评选上一年度。校长办公会终审。&quot;}">
+      <div class="grid"><a class="card" href="policies/president-honor.html" data-policy-id="president-honor" data-search="{&quot;id&quot;:&quot;president-honor&quot;,&quot;title&quot;:&quot;校长荣誉奖学金&quot;,&quot;subtitle&quot;:&quot;个人 1 万 · 团队 1.5–2 万&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;渝工程职院发〔2019〕54号&quot;,&quot;description&quot;:&quot;校内最高荣誉奖学金。优中选优、宁缺毋滥，不设名额限制。每年3月评选上一年度。校长办公会终审。&quot;}">
   
   <div>
     <h3>校长荣誉奖学金</h3>
+    <span class="search-match-label" hidden></span>
     <p>个人 1 万 · 团队 1.5–2 万</p>
 
   </div>
-</a><a class="card" href="policies/comprehensive-scholarship.html" data-search="{&quot;id&quot;:&quot;comprehensive-scholarship&quot;,&quot;title&quot;:&quot;学习综合奖学金&quot;,&quot;subtitle&quot;:&quot;甲2000元/乙1500元 · 覆盖班级人数10%&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;渝工程职院发〔2019〕54号&quot;,&quot;description&quot;:&quot;覆盖全班10%的综合性奖学金。甲等2000元/学年（4%），乙等1500元/学年（6%）。与国奖/励志奖互斥。每学年评选一次。&quot;}">
+</a><a class="card" href="policies/comprehensive-scholarship.html" data-policy-id="comprehensive-scholarship" data-search="{&quot;id&quot;:&quot;comprehensive-scholarship&quot;,&quot;title&quot;:&quot;学习综合奖学金&quot;,&quot;subtitle&quot;:&quot;甲2000元/乙1500元 · 覆盖班级人数10%&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;渝工程职院发〔2019〕54号&quot;,&quot;description&quot;:&quot;覆盖全班10%的综合性奖学金。甲等2000元/学年（4%），乙等1500元/学年（6%）。与国奖/励志奖互斥。每学年评选一次。&quot;}">
   
   <div>
     <h3>学习综合奖学金</h3>
+    <span class="search-match-label" hidden></span>
     <p>甲2000元/乙1500元 · 覆盖班级人数10%</p>
 
   </div>
-</a><a class="card" href="policies/excellence-scholarship.html" data-search="{&quot;id&quot;:&quot;excellence-scholarship&quot;,&quot;title&quot;:&quot;学习优胜奖学金&quot;,&quot;subtitle&quot;:&quot;1000元/学期 · 班级第1名&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;渝工程职院发〔2019〕54号&quot;,&quot;description&quot;:&quot;奖励各班每学期学习成绩排名第1名的学生（含并列）。每学期1000元。无补考+无旷课+无处分方可获得。&quot;}">
+</a><a class="card" href="policies/excellence-scholarship.html" data-policy-id="excellence-scholarship" data-search="{&quot;id&quot;:&quot;excellence-scholarship&quot;,&quot;title&quot;:&quot;学习优胜奖学金&quot;,&quot;subtitle&quot;:&quot;1000元/学期 · 班级第1名&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;渝工程职院发〔2019〕54号&quot;,&quot;description&quot;:&quot;奖励各班每学期学习成绩排名第1名的学生（含并列）。每学期1000元。无补考+无旷课+无处分方可获得。&quot;}">
   
   <div>
     <h3>学习优胜奖学金</h3>
+    <span class="search-match-label" hidden></span>
     <p>1000元/学期 · 班级第1名</p>
 
   </div>
-</a><a class="card" href="policies/progress-scholarship.html" data-search="{&quot;id&quot;:&quot;progress-scholarship&quot;,&quot;title&quot;:&quot;学习进步奖学金&quot;,&quot;subtitle&quot;:&quot;600元/学期 · 排名进步≥10位&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;渝工程职院发〔2019〕54号&quot;,&quot;description&quot;:&quot;奖励各班每学期成绩排名进步最多的2名学生（进步≥10名）。每学期600元。无补考+无旷课+无处分方可获得。&quot;}">
+</a><a class="card" href="policies/progress-scholarship.html" data-policy-id="progress-scholarship" data-search="{&quot;id&quot;:&quot;progress-scholarship&quot;,&quot;title&quot;:&quot;学习进步奖学金&quot;,&quot;subtitle&quot;:&quot;600元/学期 · 排名进步≥10位&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;渝工程职院发〔2019〕54号&quot;,&quot;description&quot;:&quot;奖励各班每学期成绩排名进步最多的2名学生（进步≥10名）。每学期600元。无补考+无旷课+无处分方可获得。&quot;}">
   
   <div>
     <h3>学习进步奖学金</h3>
+    <span class="search-match-label" hidden></span>
     <p>600元/学期 · 排名进步≥10位</p>
 
   </div>
-</a><a class="card" href="policies/exchange-scholarship.html" data-search="{&quot;id&quot;:&quot;exchange-scholarship&quot;,&quot;title&quot;:&quot;交换生专项奖学金&quot;,&quot;subtitle&quot;:&quot;按交换期间学费发放&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;渝工程职院发〔2019〕54号&quot;,&quot;description&quot;:&quot;鼓励优秀学生参与境外交换生学习。奖励金额为交换期间对应本学年缴纳的学费，按月计算。&quot;}">
+</a><a class="card" href="policies/exchange-scholarship.html" data-policy-id="exchange-scholarship" data-search="{&quot;id&quot;:&quot;exchange-scholarship&quot;,&quot;title&quot;:&quot;交换生专项奖学金&quot;,&quot;subtitle&quot;:&quot;按交换期间学费发放&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;渝工程职院发〔2019〕54号&quot;,&quot;description&quot;:&quot;鼓励优秀学生参与境外交换生学习。奖励金额为交换期间对应本学年缴纳的学费，按月计算。&quot;}">
   
   <div>
     <h3>交换生专项奖学金</h3>
+    <span class="search-match-label" hidden></span>
     <p>按交换期间学费发放</p>
 
   </div>
-</a><a class="card" href="policies/tuition-waiver.html" data-search="{&quot;id&quot;:&quot;tuition-waiver&quot;,&quot;title&quot;:&quot;学费减免&quot;,&quot;subtitle&quot;:&quot;最多可全免 · 不超过在校生千分之五&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;学费减免及新生困难补助实施办法（试行）&quot;,&quot;description&quot;:&quot;学校为烈士子女、孤儿、残疾学生、重大疾病等特殊困难学生提供学费减免。每年3月申请。不超过在校生千分之五。&quot;}">
+</a><a class="card" href="policies/tuition-waiver.html" data-policy-id="tuition-waiver" data-search="{&quot;id&quot;:&quot;tuition-waiver&quot;,&quot;title&quot;:&quot;学费减免&quot;,&quot;subtitle&quot;:&quot;最多可全免 · 不超过在校生千分之五&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;学费减免及新生困难补助实施办法（试行）&quot;,&quot;description&quot;:&quot;学校为烈士子女、孤儿、残疾学生、重大疾病等特殊困难学生提供学费减免。每年3月申请。不超过在校生千分之五。&quot;}">
   
   <div>
     <h3>学费减免</h3>
+    <span class="search-match-label" hidden></span>
     <p>最多可全免 · 不超过在校生千分之五</p>
 
   </div>
-</a><a class="card" href="policies/freshman-subsidy.html" data-search="{&quot;id&quot;:&quot;freshman-subsidy&quot;,&quot;title&quot;:&quot;新生困难补助&quot;,&quot;subtitle&quot;:&quot;不超过新生千分之六 · 每年9月申请&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;学费减免及新生困难补助实施办法（试行）&quot;,&quot;description&quot;:&quot;为家庭经济困难新生提供的专项补助。每年9月新生报到后申请。不超过新生千分之六。标准与学费减免分档相同。&quot;}">
+</a><a class="card" href="policies/freshman-subsidy.html" data-policy-id="freshman-subsidy" data-search="{&quot;id&quot;:&quot;freshman-subsidy&quot;,&quot;title&quot;:&quot;新生困难补助&quot;,&quot;subtitle&quot;:&quot;不超过新生千分之六 · 每年9月申请&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;学费减免及新生困难补助实施办法（试行）&quot;,&quot;description&quot;:&quot;为家庭经济困难新生提供的专项补助。每年9月新生报到后申请。不超过新生千分之六。标准与学费减免分档相同。&quot;}">
   
   <div>
     <h3>新生困难补助</h3>
+    <span class="search-match-label" hidden></span>
     <p>不超过新生千分之六 · 每年9月申请</p>
 
   </div>
-</a><a class="card" href="policies/temporary-subsidy.html" data-search="{&quot;id&quot;:&quot;temporary-subsidy&quot;,&quot;title&quot;:&quot;临时困难补助&quot;,&quot;subtitle&quot;:&quot;200-3000元/次 · 全年随时申请&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;渝工程职院学〔2017〕3号&quot;,&quot;description&quot;:&quot;因突发原因造成家庭经济特别困难的学生可随时申请。一次200-3000元，学年累计不超过 5000 元。特殊情况由领导小组讨论。&quot;}">
+</a><a class="card" href="policies/temporary-subsidy.html" data-policy-id="temporary-subsidy" data-search="{&quot;id&quot;:&quot;temporary-subsidy&quot;,&quot;title&quot;:&quot;临时困难补助&quot;,&quot;subtitle&quot;:&quot;200-3000元/次 · 全年随时申请&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;渝工程职院学〔2017〕3号&quot;,&quot;description&quot;:&quot;因突发原因造成家庭经济特别困难的学生可随时申请。一次200-3000元，学年累计不超过 5000 元。特殊情况由领导小组讨论。&quot;}">
   
   <div>
     <h3>临时困难补助</h3>
+    <span class="search-match-label" hidden></span>
     <p>200-3000元/次 · 全年随时申请</p>
 
   </div>
-</a><a class="card" href="policies/holiday-subsidy.html" data-search="{&quot;id&quot;:&quot;holiday-subsidy&quot;,&quot;title&quot;:&quot;节假日慰问金&quot;,&quot;subtitle&quot;:&quot;标准每年由领导小组确定&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;学校学生资助工作领导小组讨论决定&quot;,&quot;description&quot;:&quot;学校在重要节假日为家庭经济困难学生发放慰问金。具体标准由学校学生资助工作领导小组根据当年情况讨论确定。&quot;}">
+</a><a class="card" href="policies/holiday-subsidy.html" data-policy-id="holiday-subsidy" data-search="{&quot;id&quot;:&quot;holiday-subsidy&quot;,&quot;title&quot;:&quot;节假日慰问金&quot;,&quot;subtitle&quot;:&quot;标准每年由领导小组确定&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;学校学生资助工作领导小组讨论决定&quot;,&quot;description&quot;:&quot;学校在重要节假日为家庭经济困难学生发放慰问金。具体标准由学校学生资助工作领导小组根据当年情况讨论确定。&quot;}">
   
   <div>
     <h3>节假日慰问金</h3>
+    <span class="search-match-label" hidden></span>
     <p>标准每年由领导小组确定</p>
 
   </div>
-</a><a class="card" href="policies/work-study.html" data-search="{&quot;id&quot;:&quot;work-study&quot;,&quot;title&quot;:&quot;勤工助学&quot;,&quot;subtitle&quot;:&quot;约400个岗位 · 按小时/月计酬&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;渝工程职院学〔2021〕8号（2021年修订）&quot;,&quot;description&quot;:&quot;学生利用课余时间通过劳动获取合法报酬。全校约400个岗位，全年发放超170-200万元。家庭经济困难学生优先。&quot;}">
+</a><a class="card" href="policies/work-study.html" data-policy-id="work-study" data-search="{&quot;id&quot;:&quot;work-study&quot;,&quot;title&quot;:&quot;勤工助学&quot;,&quot;subtitle&quot;:&quot;约400个岗位 · 按小时/月计酬&quot;,&quot;tag&quot;:&quot;校内政策&quot;,&quot;source&quot;:&quot;渝工程职院学〔2021〕8号（2021年修订）&quot;,&quot;description&quot;:&quot;学生利用课余时间通过劳动获取合法报酬。全校约400个岗位，全年发放超170-200万元。家庭经济困难学生优先。&quot;}">
   
   <div>
     <h3>勤工助学</h3>
+    <span class="search-match-label" hidden></span>
     <p>约400个岗位 · 按小时/月计酬</p>
 
   </div>
@@ -253,17 +274,18 @@
     </div><div class="group-block">
       <h3 class="group-title">社会捐资 <span class="group-count">1 项</span></h3>
       <p style="color:var(--text-2);font-size:14.5px;margin:0 0 20px">由企业或基金会捐资设立、学校组织评审，非财政拨款。标准与名额以捐资方当年协议和学校通知为准。</p>
-      <div class="grid"><a class="card" href="policies/zhumeng-scholarship.html" data-search="{&quot;id&quot;:&quot;zhumeng-scholarship&quot;,&quot;title&quot;:&quot;筑梦奖学金&quot;,&quot;subtitle&quot;:&quot;4000元/年 · 中国教育发展基金会项目&quot;,&quot;tag&quot;:&quot;社会捐资&quot;,&quot;source&quot;:&quot;中国教育发展基金会（国开行、招商、平安、交通银行捐资，2023年设立）&quot;,&quot;description&quot;:&quot;国家开发银行联合多家银行捐赠设立，面向西部地区高校获得过国开行助学贷款的家庭经济困难学生。2023年设立，已连续实施多届。&quot;}">
+      <div class="grid"><a class="card" href="policies/zhumeng-scholarship.html" data-policy-id="zhumeng-scholarship" data-search="{&quot;id&quot;:&quot;zhumeng-scholarship&quot;,&quot;title&quot;:&quot;筑梦奖学金&quot;,&quot;subtitle&quot;:&quot;4000元/年 · 中国教育发展基金会项目&quot;,&quot;tag&quot;:&quot;社会捐资&quot;,&quot;source&quot;:&quot;中国教育发展基金会（国开行、招商、平安、交通银行捐资，2023年设立）&quot;,&quot;description&quot;:&quot;国家开发银行联合多家银行捐赠设立，面向西部地区高校获得过国开行助学贷款的家庭经济困难学生。2023年设立，已连续实施多届。&quot;}">
   
   <div>
     <h3>筑梦奖学金</h3>
+    <span class="search-match-label" hidden></span>
     <p>4000元/年 · 中国教育发展基金会项目</p>
 
   </div>
 </a></div>
     </div>
     </div>
-    <div id="noresult" class="empty" hidden>没有找到相关项目，试试“国奖”“贷款”“勤工”或“临时困难”。</div>
+    <div id="noresult" class="empty" hidden>没有找到明确匹配的项目。试试“国奖”“贷款”“勤工”或“临时困难”；涉及个人资格、材料或特殊情况，请向辅导员或学校资助中心咨询。</div>
   </div>
 </section>
 
